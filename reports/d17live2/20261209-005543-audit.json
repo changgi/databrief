@@ -1,0 +1,1124 @@
+{
+  "meta": {
+    "generated_at": "2026-12-09 00:55:55 KST",
+    "version": "1.1.0",
+    "browser": "159.0.8154.6",
+    "python": "3.12.16",
+    "platform": "Linux-6.12.118-guest-1.2-x86_64-with-glibc2.41",
+    "viewports": {
+      "desktop": [
+        1920,
+        1080
+      ],
+      "mobile": [
+        390,
+        844
+      ]
+    },
+    "json_path": "reports/d17live2/20261209-005543-audit.json",
+    "md_path": "reports/d17live2/20261209-005543-audit.md",
+    "reference": "references/design-17-sites.md"
+  },
+  "sites": [
+    {
+      "url": "https://changgi.github.io/databrief/",
+      "label": "changgi.github.io",
+      "desktop": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080,
+          "kind": "desktop"
+        },
+        "url": "https://changgi.github.io/databrief/",
+        "label": "changgi.github.io",
+        "status": 200,
+        "navError": null,
+        "metrics": {
+          "doc": {
+            "title": "Databrief — 표 한 장에서 분석 보고서까지",
+            "lang": "ko",
+            "url": "https://changgi.github.io/databrief/",
+            "readyState": "complete",
+            "bodyHeight": 6578,
+            "pageHeight": 6578
+          },
+          "overflow": {
+            "px": 0,
+            "viewportW": 1920,
+            "scrollW": 1920,
+            "offenders": []
+          },
+          "type": {
+            "bodySize": 15.5,
+            "bodySamples": 30,
+            "rootSize": 16,
+            "h1Size": 54,
+            "ratio": 3.48,
+            "h1Count": 1,
+            "h2Count": 6,
+            "h3Count": 8,
+            "h2Size": 33,
+            "h3Size": 16.5,
+            "h1Text": "표 한 장,보고서 한 장",
+            "h1Texts": [
+              "표 한 장,보고서 한 장"
+            ],
+            "h2Text": "표를 그대로 붙여넣으세요",
+            "h3Text": "열별 요약",
+            "fontFamilies": [
+              "system-ui",
+              "Noto Sans KR",
+              "JetBrains Mono",
+              "Noto Serif KR",
+              "ui-sans-serif",
+              "Arial"
+            ],
+            "fontFamilyCount": 6
+          },
+          "footer": {
+            "found": true,
+            "height": 278,
+            "links": 5,
+            "hasCopyright": true,
+            "hasSource": true,
+            "text": "Databrief 표의 빈 칸·중복·이상치·집단 차이·상관·모형 비교를 브라우저 안에서 계산하고, 근거 수치가 붙은 문장으로 돌려줍니다. 자동 문장은 결론을 대신하지 않습니다. GitHub 저장소 사용 안내 MIT 라이선스 계산 규칙 만든 사람 © 2026 송창기 · MIT License · 개인정보 처리 없음(no server) 버전 v1.0.0 · 외부 CDN 0 · 정적 페이지",
+            "tag": "footer"
+          },
+          "motion": {
+            "scanned": 760,
+            "transitioned": 23,
+            "animatedEls": 0,
+            "infiniteAnimations": 0,
+            "layoutTransitionCount": 0,
+            "longTransitionCount": 0,
+            "layoutTransitions": [],
+            "longTransitions": [],
+            "runningAnimations": 0,
+            "totalAnimations": 0
+          },
+          "touch": {
+            "total": 35,
+            "compliant": 35,
+            "hardCount": 0,
+            "softCount": 0,
+            "hard": [],
+            "soft": []
+          },
+          "contrast": {
+            "checked": 275,
+            "pass": 275,
+            "fail": 0,
+            "unknown": 0,
+            "worst": []
+          },
+          "hero": {
+            "h1InViewport": true,
+            "ctaInViewport": 2,
+            "ctaTexts": [
+              "표 넣기로 바로 가기",
+              "샘플 280행으로 시작"
+            ],
+            "linksInViewport": 15
+          },
+          "depth": {
+            "bodyBgImage": true,
+            "layeredSections": 3,
+            "shadowCards": 1,
+            "gradientCount": 4,
+            "paperSignal": false
+          },
+          "icons": {
+            "svgCount": 2,
+            "strokeWidths": [
+              "1.8"
+            ]
+          },
+          "metaSeo": {
+            "icons": [
+              {
+                "rel": "icon",
+                "href": "assets/favicon.svg",
+                "type": "image/svg+xml",
+                "sizes": ""
+              },
+              {
+                "rel": "icon",
+                "href": "assets/favicon-32.png",
+                "type": "image/png",
+                "sizes": "32x32"
+              },
+              {
+                "rel": "apple-touch-icon",
+                "href": "assets/apple-touch-icon.png",
+                "type": "",
+                "sizes": ""
+              }
+            ],
+            "iconDoublePrefix": 0,
+            "iconDataEmpty": 0,
+            "ogImage": "https://changgi.github.io/databrief/og.png",
+            "ogUrl": "https://changgi.github.io/databrief/",
+            "ogImageWidth": "1200",
+            "ogImageHeight": "630",
+            "ogTitle": "표 한 장이 보고서 한 장이 되려면",
+            "twitterCard": "summary_large_image",
+            "twitterImage": "https://changgi.github.io/databrief/og.png",
+            "canonical": "https://changgi.github.io/databrief/",
+            "canonicalCount": 1,
+            "themeColor": "#f5f3ee"
+          },
+          "clipGuard": {
+            "html": "clip",
+            "body": "clip"
+          },
+          "tokens": {
+            "cssCustomProperties": 22
+          },
+          "sections": {
+            "sectionCount": 7,
+            "navCount": 2
+          }
+        },
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "warnings": [],
+        "css": {
+          "reducedMotionQuery": true,
+          "hasWillChange": false,
+          "blockedSheets": 0,
+          "bytes": 28438,
+          "keyframes": 0,
+          "customProperties": 33
+        },
+        "motionProbe": {
+          "normal": {
+            "animated": 0,
+            "transitions": 23,
+            "running": 0
+          },
+          "reduce": {
+            "animated": 0,
+            "transitions": 0,
+            "running": 0
+          }
+        },
+        "overflowTrace": {
+          "max": 0,
+          "at": 0,
+          "final": 0,
+          "samples": 86
+        },
+        "faviconIco": null,
+        "hydration": {
+          "mismatch": false,
+          "samples": []
+        },
+        "screenshot": "reports/d17live2/shots/changgi.github.io-databrief-1920x1080.png",
+        "durationMs": 3104
+      },
+      "mobile": {
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "kind": "mobile"
+        },
+        "url": "https://changgi.github.io/databrief/",
+        "label": "changgi.github.io",
+        "status": 200,
+        "navError": null,
+        "metrics": {
+          "doc": {
+            "title": "Databrief — 표 한 장에서 분석 보고서까지",
+            "lang": "ko",
+            "url": "https://changgi.github.io/databrief/",
+            "readyState": "complete",
+            "bodyHeight": 9813,
+            "pageHeight": 9813
+          },
+          "overflow": {
+            "px": 0,
+            "viewportW": 390,
+            "scrollW": 390,
+            "offenders": []
+          },
+          "type": {
+            "bodySize": 15.5,
+            "bodySamples": 30,
+            "rootSize": 16,
+            "h1Size": 34,
+            "ratio": 2.19,
+            "h1Count": 1,
+            "h2Count": 6,
+            "h3Count": 8,
+            "h2Size": 25,
+            "h3Size": 16.5,
+            "h1Text": "표 한 장,보고서 한 장",
+            "h1Texts": [
+              "표 한 장,보고서 한 장"
+            ],
+            "h2Text": "표를 그대로 붙여넣으세요",
+            "h3Text": "열별 요약",
+            "fontFamilies": [
+              "system-ui",
+              "Noto Sans KR",
+              "JetBrains Mono",
+              "Noto Serif KR",
+              "ui-sans-serif",
+              "Arial"
+            ],
+            "fontFamilyCount": 6
+          },
+          "footer": {
+            "found": true,
+            "height": 542,
+            "links": 5,
+            "hasCopyright": true,
+            "hasSource": true,
+            "text": "Databrief 표의 빈 칸·중복·이상치·집단 차이·상관·모형 비교를 브라우저 안에서 계산하고, 근거 수치가 붙은 문장으로 돌려줍니다. 자동 문장은 결론을 대신하지 않습니다. GitHub 저장소 사용 안내 MIT 라이선스 계산 규칙 만든 사람 © 2026 송창기 · MIT License · 개인정보 처리 없음(no server) 버전 v1.0.0 · 외부 CDN 0 · 정적 페이지",
+            "tag": "footer"
+          },
+          "motion": {
+            "scanned": 760,
+            "transitioned": 23,
+            "animatedEls": 0,
+            "infiniteAnimations": 0,
+            "layoutTransitionCount": 0,
+            "longTransitionCount": 0,
+            "layoutTransitions": [],
+            "longTransitions": [],
+            "runningAnimations": 0,
+            "totalAnimations": 0
+          },
+          "touch": {
+            "total": 34,
+            "compliant": 34,
+            "hardCount": 0,
+            "softCount": 0,
+            "hard": [],
+            "soft": []
+          },
+          "contrast": {
+            "checked": 273,
+            "pass": 273,
+            "fail": 0,
+            "unknown": 0,
+            "worst": []
+          },
+          "hero": {
+            "h1InViewport": true,
+            "ctaInViewport": 2,
+            "ctaTexts": [
+              "표 넣기로 바로 가기",
+              "샘플 280행으로 시작"
+            ],
+            "linksInViewport": 12
+          },
+          "depth": {
+            "bodyBgImage": true,
+            "layeredSections": 3,
+            "shadowCards": 2,
+            "gradientCount": 4,
+            "paperSignal": false
+          },
+          "icons": {
+            "svgCount": 2,
+            "strokeWidths": [
+              "1.8"
+            ]
+          },
+          "metaSeo": {
+            "icons": [
+              {
+                "rel": "icon",
+                "href": "assets/favicon.svg",
+                "type": "image/svg+xml",
+                "sizes": ""
+              },
+              {
+                "rel": "icon",
+                "href": "assets/favicon-32.png",
+                "type": "image/png",
+                "sizes": "32x32"
+              },
+              {
+                "rel": "apple-touch-icon",
+                "href": "assets/apple-touch-icon.png",
+                "type": "",
+                "sizes": ""
+              }
+            ],
+            "iconDoublePrefix": 0,
+            "iconDataEmpty": 0,
+            "ogImage": "https://changgi.github.io/databrief/og.png",
+            "ogUrl": "https://changgi.github.io/databrief/",
+            "ogImageWidth": "1200",
+            "ogImageHeight": "630",
+            "ogTitle": "표 한 장이 보고서 한 장이 되려면",
+            "twitterCard": "summary_large_image",
+            "twitterImage": "https://changgi.github.io/databrief/og.png",
+            "canonical": "https://changgi.github.io/databrief/",
+            "canonicalCount": 1,
+            "themeColor": "#f5f3ee"
+          },
+          "clipGuard": {
+            "html": "clip",
+            "body": "clip"
+          },
+          "tokens": {
+            "cssCustomProperties": 22
+          },
+          "sections": {
+            "sectionCount": 7,
+            "navCount": 2
+          }
+        },
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "warnings": [],
+        "css": {
+          "reducedMotionQuery": true,
+          "hasWillChange": false,
+          "blockedSheets": 0,
+          "bytes": 28438,
+          "keyframes": 0,
+          "customProperties": 33
+        },
+        "motionProbe": {
+          "normal": {
+            "animated": 0,
+            "transitions": 23,
+            "running": 0
+          },
+          "reduce": {
+            "animated": 0,
+            "transitions": 0,
+            "running": 0
+          }
+        },
+        "overflowTrace": {
+          "max": 0,
+          "at": 0,
+          "final": 0,
+          "samples": 83
+        },
+        "faviconIco": null,
+        "hydration": {
+          "mismatch": false,
+          "samples": []
+        },
+        "screenshot": "reports/d17live2/shots/changgi.github.io-databrief-390x844.png",
+        "durationMs": 2238
+      },
+      "scored": {
+        "criteria": [
+          {
+            "key": "overflow",
+            "name": "① 가로 넘침 0",
+            "ref": "Mobbin / BeUI",
+            "max": 20,
+            "score": 20,
+            "status": "pass",
+            "summary": "넘침 0px (390) · 넘침 0px (1920)",
+            "evidence": [
+              "1920px — 스크롤 폭 1920px / 뷰포트 1920px · 넘침 0px",
+              "390px — 스크롤 폭 390px / 뷰포트 390px · 넘침 0px"
+            ]
+          },
+          {
+            "key": "errors",
+            "name": "② 콘솔·페이지 오류 0",
+            "ref": "안정성",
+            "max": 15,
+            "score": 15.0,
+            "status": "pass",
+            "summary": "오류 0건 (1920 0 · 390 0)",
+            "evidence": [
+              "콘솔 오류 0 · 페이지 예외 0"
+            ]
+          },
+          {
+            "key": "type",
+            "name": "③ 타이포 위계",
+            "ref": "Font in Logo / Recent Design",
+            "max": 15,
+            "score": 15.0,
+            "status": "pass",
+            "summary": "H1/본문 3.48:1 · H1 1개",
+            "evidence": [
+              "본문 15.5px · H1 54px → 비율 **3.48:1** (기준 1.6:1)",
+              "H1 1개 · H2 6개 · H3 8개",
+              "크기: H1 54.0px / H2 33.0px / H3 16.5px",
+              "H1 문구: “표 한 장,보고서 한 장”",
+              "폰트 계열 6종 사용: system-ui, Noto Sans KR, JetBrains Mono, Noto Serif KR, ui-sans-serif"
+            ]
+          },
+          {
+            "key": "footer",
+            "name": "④ 푸터 구조",
+            "ref": "Footer Design",
+            "max": 15,
+            "score": 15.0,
+            "status": "pass",
+            "summary": "푸터 있음 · 링크 5개",
+            "evidence": [
+              "푸터 발견 (`footer`, 높이 278px)",
+              "링크 5개 · 저작권 표기 있음 · 출처/버전/약관 있음",
+              "문구: “Databrief 표의 빈 칸·중복·이상치·집단 차이·상관·모형 비교를 브라우저 안에서 계산하고, 근거 수치가 붙은 문장으로 돌려줍니다. 자동 문장은 결론을 대신하지 않습니다. GitHub 저장소 사용 안내 MIT 라이선스 계산 규칙 만든 사람 © 2026 송창기 · MIT Licens”"
+            ]
+          },
+          {
+            "key": "motion",
+            "name": "⑤ 60fps·reduced-motion",
+            "ref": "60FPS / Motion in Design",
+            "max": 15,
+            "score": 15.0,
+            "status": "pass",
+            "summary": "reduced-motion 대응 · 레이아웃 트랜지션 0개",
+            "evidence": [
+              "`prefers-reduced-motion` CSS 있음 · 기능 반응 확인 (애니메이션 23개 → 0개)",
+              "레이아웃 속성 트랜지션 0개 (width·height·top·left 등 → GPU 비친화)",
+              "0.3초 초과 트랜지션 0개 · 정의된 @keyframes 0개"
+            ]
+          },
+          {
+            "key": "touch",
+            "name": "⑥ 터치 타겟",
+            "ref": "BeUI / Mobbin",
+            "max": 10,
+            "score": 10.0,
+            "status": "pass",
+            "summary": "44px 충족률 100.0% (34개)",
+            "evidence": [
+              "390px 상호작용 요소 34개 중 44px 미만 0개 (작은 타겟 0개 · 24~43px 0개) → 충족률 100.0%"
+            ]
+          },
+          {
+            "key": "contrast",
+            "name": "⑦ 명도 대비",
+            "ref": "WCAG AA",
+            "max": 10,
+            "score": 10.0,
+            "status": "pass",
+            "summary": "통과율 100.0% (275/275)",
+            "evidence": [
+              "검사 275개 · 통과 275개 (100.0%) · 미달 0개 · 판정불가(배경 이미지) 0개"
+            ]
+          }
+        ],
+        "total": 100.0,
+        "grade": "A+",
+        "measured": true,
+        "max": 100,
+        "summary": {
+          "title": "Databrief — 표 한 장에서 분석 보고서까지",
+          "status": 200,
+          "desktop": {
+            "overflowPx": 0,
+            "errors": 0,
+            "h1": "표 한 장,보고서 한 장",
+            "bodyHeight": 6578,
+            "durationMs": 3104
+          },
+          "mobile": {
+            "overflowPx": 0,
+            "errors": 0,
+            "touchTotal": 34,
+            "durationMs": 2238
+          }
+        }
+      },
+      "gate": {
+        "checks": [
+          {
+            "key": "favicon",
+            "status": "pass",
+            "evidence": [
+              "icon `icon` href `assets/favicon.svg`",
+              "icon `icon` href `assets/favicon-32.png`",
+              "icon `apple-touch-icon` href `assets/apple-touch-icon.png`"
+            ]
+          },
+          {
+            "key": "share_card",
+            "status": "pass",
+            "evidence": [
+              "og:image `https://changgi.github.io/databrief/og.png` · og:image:width×height 1200×630",
+              "og:url `https://changgi.github.io/databrief/` · canonical `https://changgi.github.io/databrief/` · twitter:card `summary_large_image`"
+            ]
+          },
+          {
+            "key": "hydration",
+            "status": "pass",
+            "evidence": [
+              "콘솔 오류 0 · 페이지 예외 0 · 하이드레이션 신호 없음"
+            ]
+          },
+          {
+            "key": "mobile_width",
+            "status": "pass",
+            "evidence": [
+              "로딩 중 최대 넘침 0px (t=0ms, 샘플 83) · settle 후 0px",
+              "`overflow-x` html=clip · body=clip"
+            ]
+          }
+        ],
+        "failed": 0,
+        "warned": 0,
+        "passed": 4,
+        "ok": true
+      },
+      "actions": []
+    },
+    {
+      "url": "https://changgi.github.io/databrief/?lang=en",
+      "label": "changgi.github.io",
+      "desktop": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080,
+          "kind": "desktop"
+        },
+        "url": "https://changgi.github.io/databrief/?lang=en",
+        "label": "changgi.github.io",
+        "status": 200,
+        "navError": null,
+        "metrics": {
+          "doc": {
+            "title": "Databrief — from one table to one report",
+            "lang": "en",
+            "url": "https://changgi.github.io/databrief/?lang=en",
+            "readyState": "complete",
+            "bodyHeight": 6716,
+            "pageHeight": 6716
+          },
+          "overflow": {
+            "px": 0,
+            "viewportW": 1920,
+            "scrollW": 1920,
+            "offenders": []
+          },
+          "type": {
+            "bodySize": 15,
+            "bodySamples": 49,
+            "rootSize": 16,
+            "h1Size": 54,
+            "ratio": 3.6,
+            "h1Count": 1,
+            "h2Count": 6,
+            "h3Count": 8,
+            "h2Size": 33,
+            "h3Size": 16.5,
+            "h1Text": "One table,one report",
+            "h1Texts": [
+              "One table,one report"
+            ],
+            "h2Text": "Paste the table as it is",
+            "h3Text": "Column summary",
+            "fontFamilies": [
+              "Noto Sans KR",
+              "system-ui",
+              "JetBrains Mono",
+              "Noto Serif KR",
+              "ui-sans-serif",
+              "Arial"
+            ],
+            "fontFamilyCount": 6
+          },
+          "footer": {
+            "found": true,
+            "height": 278,
+            "links": 5,
+            "hasCopyright": true,
+            "hasSource": true,
+            "text": "Databrief Blank cells, duplicates, outliers, group gaps, correlation and model comparison are computed inside the browser and returned as sentences with the numbers attached. Automatic sentences do not replace a conclusi",
+            "tag": "footer"
+          },
+          "motion": {
+            "scanned": 760,
+            "transitioned": 23,
+            "animatedEls": 0,
+            "infiniteAnimations": 0,
+            "layoutTransitionCount": 0,
+            "longTransitionCount": 0,
+            "layoutTransitions": [],
+            "longTransitions": [],
+            "runningAnimations": 0,
+            "totalAnimations": 0
+          },
+          "touch": {
+            "total": 35,
+            "compliant": 35,
+            "hardCount": 0,
+            "softCount": 0,
+            "hard": [],
+            "soft": []
+          },
+          "contrast": {
+            "checked": 281,
+            "pass": 281,
+            "fail": 0,
+            "unknown": 0,
+            "worst": []
+          },
+          "hero": {
+            "h1InViewport": true,
+            "ctaInViewport": 1,
+            "ctaTexts": [
+              "Start with 280 sample rows"
+            ],
+            "linksInViewport": 15
+          },
+          "depth": {
+            "bodyBgImage": true,
+            "layeredSections": 3,
+            "shadowCards": 1,
+            "gradientCount": 4,
+            "paperSignal": false
+          },
+          "icons": {
+            "svgCount": 2,
+            "strokeWidths": [
+              "1.8"
+            ]
+          },
+          "metaSeo": {
+            "icons": [
+              {
+                "rel": "icon",
+                "href": "assets/favicon.svg",
+                "type": "image/svg+xml",
+                "sizes": ""
+              },
+              {
+                "rel": "icon",
+                "href": "assets/favicon-32.png",
+                "type": "image/png",
+                "sizes": "32x32"
+              },
+              {
+                "rel": "apple-touch-icon",
+                "href": "assets/apple-touch-icon.png",
+                "type": "",
+                "sizes": ""
+              }
+            ],
+            "iconDoublePrefix": 0,
+            "iconDataEmpty": 0,
+            "ogImage": "https://changgi.github.io/databrief/og.png",
+            "ogUrl": "https://changgi.github.io/databrief/",
+            "ogImageWidth": "1200",
+            "ogImageHeight": "630",
+            "ogTitle": "From one table to one report",
+            "twitterCard": "summary_large_image",
+            "twitterImage": "https://changgi.github.io/databrief/og.png",
+            "canonical": "https://changgi.github.io/databrief/",
+            "canonicalCount": 1,
+            "themeColor": "#f5f3ee"
+          },
+          "clipGuard": {
+            "html": "clip",
+            "body": "clip"
+          },
+          "tokens": {
+            "cssCustomProperties": 22
+          },
+          "sections": {
+            "sectionCount": 7,
+            "navCount": 2
+          }
+        },
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "warnings": [],
+        "css": {
+          "reducedMotionQuery": true,
+          "hasWillChange": false,
+          "blockedSheets": 0,
+          "bytes": 28438,
+          "keyframes": 0,
+          "customProperties": 33
+        },
+        "motionProbe": {
+          "normal": {
+            "animated": 0,
+            "transitions": 23,
+            "running": 0
+          },
+          "reduce": {
+            "animated": 0,
+            "transitions": 0,
+            "running": 0
+          }
+        },
+        "overflowTrace": {
+          "max": 0,
+          "at": 0,
+          "final": 0,
+          "samples": 85
+        },
+        "faviconIco": null,
+        "hydration": {
+          "mismatch": false,
+          "samples": []
+        },
+        "screenshot": "reports/d17live2/shots/changgi.github.io-databrief-lang-en-1920x1080.png",
+        "durationMs": 2644
+      },
+      "mobile": {
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "kind": "mobile"
+        },
+        "url": "https://changgi.github.io/databrief/?lang=en",
+        "label": "changgi.github.io",
+        "status": 200,
+        "navError": null,
+        "metrics": {
+          "doc": {
+            "title": "Databrief — from one table to one report",
+            "lang": "en",
+            "url": "https://changgi.github.io/databrief/?lang=en",
+            "readyState": "complete",
+            "bodyHeight": 10523,
+            "pageHeight": 10523
+          },
+          "overflow": {
+            "px": 0,
+            "viewportW": 390,
+            "scrollW": 390,
+            "offenders": []
+          },
+          "type": {
+            "bodySize": 15,
+            "bodySamples": 49,
+            "rootSize": 16,
+            "h1Size": 34,
+            "ratio": 2.27,
+            "h1Count": 1,
+            "h2Count": 6,
+            "h3Count": 8,
+            "h2Size": 25,
+            "h3Size": 16.5,
+            "h1Text": "One table,one report",
+            "h1Texts": [
+              "One table,one report"
+            ],
+            "h2Text": "Paste the table as it is",
+            "h3Text": "Column summary",
+            "fontFamilies": [
+              "Noto Sans KR",
+              "system-ui",
+              "JetBrains Mono",
+              "Noto Serif KR",
+              "ui-sans-serif",
+              "Arial"
+            ],
+            "fontFamilyCount": 6
+          },
+          "footer": {
+            "found": true,
+            "height": 615,
+            "links": 5,
+            "hasCopyright": true,
+            "hasSource": true,
+            "text": "Databrief Blank cells, duplicates, outliers, group gaps, correlation and model comparison are computed inside the browser and returned as sentences with the numbers attached. Automatic sentences do not replace a conclusi",
+            "tag": "footer"
+          },
+          "motion": {
+            "scanned": 760,
+            "transitioned": 23,
+            "animatedEls": 0,
+            "infiniteAnimations": 0,
+            "layoutTransitionCount": 0,
+            "longTransitionCount": 0,
+            "layoutTransitions": [],
+            "longTransitions": [],
+            "runningAnimations": 0,
+            "totalAnimations": 0
+          },
+          "touch": {
+            "total": 34,
+            "compliant": 34,
+            "hardCount": 0,
+            "softCount": 0,
+            "hard": [],
+            "soft": []
+          },
+          "contrast": {
+            "checked": 279,
+            "pass": 279,
+            "fail": 0,
+            "unknown": 0,
+            "worst": []
+          },
+          "hero": {
+            "h1InViewport": true,
+            "ctaInViewport": 1,
+            "ctaTexts": [
+              "Start with 280 sample rows"
+            ],
+            "linksInViewport": 12
+          },
+          "depth": {
+            "bodyBgImage": true,
+            "layeredSections": 3,
+            "shadowCards": 2,
+            "gradientCount": 4,
+            "paperSignal": false
+          },
+          "icons": {
+            "svgCount": 2,
+            "strokeWidths": [
+              "1.8"
+            ]
+          },
+          "metaSeo": {
+            "icons": [
+              {
+                "rel": "icon",
+                "href": "assets/favicon.svg",
+                "type": "image/svg+xml",
+                "sizes": ""
+              },
+              {
+                "rel": "icon",
+                "href": "assets/favicon-32.png",
+                "type": "image/png",
+                "sizes": "32x32"
+              },
+              {
+                "rel": "apple-touch-icon",
+                "href": "assets/apple-touch-icon.png",
+                "type": "",
+                "sizes": ""
+              }
+            ],
+            "iconDoublePrefix": 0,
+            "iconDataEmpty": 0,
+            "ogImage": "https://changgi.github.io/databrief/og.png",
+            "ogUrl": "https://changgi.github.io/databrief/",
+            "ogImageWidth": "1200",
+            "ogImageHeight": "630",
+            "ogTitle": "From one table to one report",
+            "twitterCard": "summary_large_image",
+            "twitterImage": "https://changgi.github.io/databrief/og.png",
+            "canonical": "https://changgi.github.io/databrief/",
+            "canonicalCount": 1,
+            "themeColor": "#f5f3ee"
+          },
+          "clipGuard": {
+            "html": "clip",
+            "body": "clip"
+          },
+          "tokens": {
+            "cssCustomProperties": 22
+          },
+          "sections": {
+            "sectionCount": 7,
+            "navCount": 2
+          }
+        },
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "warnings": [],
+        "css": {
+          "reducedMotionQuery": true,
+          "hasWillChange": false,
+          "blockedSheets": 0,
+          "bytes": 28438,
+          "keyframes": 0,
+          "customProperties": 33
+        },
+        "motionProbe": {
+          "normal": {
+            "animated": 0,
+            "transitions": 23,
+            "running": 0
+          },
+          "reduce": {
+            "animated": 0,
+            "transitions": 0,
+            "running": 0
+          }
+        },
+        "overflowTrace": {
+          "max": 0,
+          "at": 0,
+          "final": 0,
+          "samples": 89
+        },
+        "faviconIco": null,
+        "hydration": {
+          "mismatch": false,
+          "samples": []
+        },
+        "screenshot": "reports/d17live2/shots/changgi.github.io-databrief-lang-en-390x844.png",
+        "durationMs": 2659
+      },
+      "scored": {
+        "criteria": [
+          {
+            "key": "overflow",
+            "name": "① 가로 넘침 0",
+            "ref": "Mobbin / BeUI",
+            "max": 20,
+            "score": 20,
+            "status": "pass",
+            "summary": "넘침 0px (390) · 넘침 0px (1920)",
+            "evidence": [
+              "1920px — 스크롤 폭 1920px / 뷰포트 1920px · 넘침 0px",
+              "390px — 스크롤 폭 390px / 뷰포트 390px · 넘침 0px"
+            ]
+          },
+          {
+            "key": "errors",
+            "name": "② 콘솔·페이지 오류 0",
+            "ref": "안정성",
+            "max": 15,
+            "score": 15.0,
+            "status": "pass",
+            "summary": "오류 0건 (1920 0 · 390 0)",
+            "evidence": [
+              "콘솔 오류 0 · 페이지 예외 0"
+            ]
+          },
+          {
+            "key": "type",
+            "name": "③ 타이포 위계",
+            "ref": "Font in Logo / Recent Design",
+            "max": 15,
+            "score": 15.0,
+            "status": "pass",
+            "summary": "H1/본문 3.6:1 · H1 1개",
+            "evidence": [
+              "본문 15px · H1 54px → 비율 **3.6:1** (기준 1.6:1)",
+              "H1 1개 · H2 6개 · H3 8개",
+              "크기: H1 54.0px / H2 33.0px / H3 16.5px",
+              "H1 문구: “One table,one report”",
+              "폰트 계열 6종 사용: Noto Sans KR, system-ui, JetBrains Mono, Noto Serif KR, ui-sans-serif"
+            ]
+          },
+          {
+            "key": "footer",
+            "name": "④ 푸터 구조",
+            "ref": "Footer Design",
+            "max": 15,
+            "score": 15.0,
+            "status": "pass",
+            "summary": "푸터 있음 · 링크 5개",
+            "evidence": [
+              "푸터 발견 (`footer`, 높이 278px)",
+              "링크 5개 · 저작권 표기 있음 · 출처/버전/약관 있음",
+              "문구: “Databrief Blank cells, duplicates, outliers, group gaps, correlation and model comparison are computed inside the browser and returned as sentences with the num”"
+            ]
+          },
+          {
+            "key": "motion",
+            "name": "⑤ 60fps·reduced-motion",
+            "ref": "60FPS / Motion in Design",
+            "max": 15,
+            "score": 15.0,
+            "status": "pass",
+            "summary": "reduced-motion 대응 · 레이아웃 트랜지션 0개",
+            "evidence": [
+              "`prefers-reduced-motion` CSS 있음 · 기능 반응 확인 (애니메이션 23개 → 0개)",
+              "레이아웃 속성 트랜지션 0개 (width·height·top·left 등 → GPU 비친화)",
+              "0.3초 초과 트랜지션 0개 · 정의된 @keyframes 0개"
+            ]
+          },
+          {
+            "key": "touch",
+            "name": "⑥ 터치 타겟",
+            "ref": "BeUI / Mobbin",
+            "max": 10,
+            "score": 10.0,
+            "status": "pass",
+            "summary": "44px 충족률 100.0% (34개)",
+            "evidence": [
+              "390px 상호작용 요소 34개 중 44px 미만 0개 (작은 타겟 0개 · 24~43px 0개) → 충족률 100.0%"
+            ]
+          },
+          {
+            "key": "contrast",
+            "name": "⑦ 명도 대비",
+            "ref": "WCAG AA",
+            "max": 10,
+            "score": 10.0,
+            "status": "pass",
+            "summary": "통과율 100.0% (281/281)",
+            "evidence": [
+              "검사 281개 · 통과 281개 (100.0%) · 미달 0개 · 판정불가(배경 이미지) 0개"
+            ]
+          }
+        ],
+        "total": 100.0,
+        "grade": "A+",
+        "measured": true,
+        "max": 100,
+        "summary": {
+          "title": "Databrief — from one table to one report",
+          "status": 200,
+          "desktop": {
+            "overflowPx": 0,
+            "errors": 0,
+            "h1": "One table,one report",
+            "bodyHeight": 6716,
+            "durationMs": 2644
+          },
+          "mobile": {
+            "overflowPx": 0,
+            "errors": 0,
+            "touchTotal": 34,
+            "durationMs": 2659
+          }
+        }
+      },
+      "gate": {
+        "checks": [
+          {
+            "key": "favicon",
+            "status": "pass",
+            "evidence": [
+              "icon `icon` href `assets/favicon.svg`",
+              "icon `icon` href `assets/favicon-32.png`",
+              "icon `apple-touch-icon` href `assets/apple-touch-icon.png`"
+            ]
+          },
+          {
+            "key": "share_card",
+            "status": "pass",
+            "evidence": [
+              "og:image `https://changgi.github.io/databrief/og.png` · og:image:width×height 1200×630",
+              "og:url `https://changgi.github.io/databrief/` · canonical `https://changgi.github.io/databrief/` · twitter:card `summary_large_image`"
+            ]
+          },
+          {
+            "key": "hydration",
+            "status": "pass",
+            "evidence": [
+              "콘솔 오류 0 · 페이지 예외 0 · 하이드레이션 신호 없음"
+            ]
+          },
+          {
+            "key": "mobile_width",
+            "status": "pass",
+            "evidence": [
+              "로딩 중 최대 넘침 0px (t=0ms, 샘플 89) · settle 후 0px",
+              "`overflow-x` html=clip · body=clip"
+            ]
+          }
+        ],
+        "failed": 0,
+        "warned": 0,
+        "passed": 4,
+        "ok": true
+      },
+      "actions": []
+    }
+  ]
+}
