@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Databrief — 표 한 장에서 분석 보고서까지</title>
+<meta name="description" content="사업성과·운영 표를 붙여넣으면 프로파일·이상치·집단 통계·상관·4개 회귀모형 비교까지 한 화면에서 계산하고, 근거 수치가 붙은 보고서 문장으로 돌려줍니다. 표는 브라우저를 떠나지 않습니다.">
+<link rel="canonical" href="https://changgi.github.io/databrief/">
+<meta name="theme-color" content="#f5f3ee">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Databrief">
+<meta property="og:title" content="표 한 장이 보고서 한 장이 되려면">
+<meta property="og:description" content="프로파일 · 이상치 · 집단 통계 · 상관 · 4개 모형 비교 · 근거가 붙은 문장. 붙여넣은 표는 전송되지 않습니다.">
+<meta property="og:url" content="https://changgi.github.io/databrief/">
+<meta property="og:image" content="https://changgi.github.io/databrief/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Databrief 화면 — 네 모형의 R² 비교와 보고서 문장">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Databrief — 표 한 장에서 분석 보고서까지">
+<meta name="twitter:description" content="표를 붙여넣으면 프로파일·이상치·상관·모형 비교를 계산하고 근거 수치가 붙은 문장으로 돌려줍니다.">
+<meta name="twitter:image" content="https://changgi.github.io/databrief/og.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="assets/app.css" as="style">
+<link rel="stylesheet" href="assets/app.css">
+<script src="i18n.js" data-base="ko" data-slot=".topbar__inner" data-ink="dark" defer></script>
+<style>
+  :focus-visible { outline: 2px solid #a24e26; outline-offset: 2px; }
+  a, button, input, select, textarea, summary, [role="button"] { touch-action: manipulation; }
+  html { overflow-x: clip; }
+</style>
+<script>
+/* 언어를 첫 페인트 전에 정한다 — ?lang → localStorage → 시간대·브라우저 언어. */
+(function () {
+  try {
+    var p = new URLSearchParams(location.search).get('lang');
+    var s = null;
+    try { s = localStorage.getItem('i18n-lang'); } catch (e) {}
+    var l = (p === 'en' || p === 'ko') ? p : (s === 'en' || s === 'ko') ? s :
+      ((Intl.DateTimeFormat().resolvedOptions().timeZone === 'Asia/Seoul' ||
+        String(navigator.language || '').toLowerCase().indexOf('ko') === 0) ? 'ko' : 'en');
+    document.documentElement.lang = l;
+    document.documentElement.setAttribute('data-lang', l);
+    document.documentElement.setAttribute('data-i18n-source', (p === 'en' || p === 'ko') ? 'url' : (s ? 'stored' : 'auto'));
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+
+<a class="skip" href="#input">표 넣기로 바로 가기</a>
+
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="./" aria-label="Databrief 홈">
+      <span class="brand__mark" aria-hidden="true">DB</span>
+      <span class="brand__name"><b>Databrief</b><span>표에서 보고서까지</span></span>
+    </a>
+    <nav class="topnav" aria-label="주요 섹션">
+      <a href="#input">표</a>
+      <a href="#profile">프로파일</a>
+      <a href="#model">모형</a>
+      <a href="#report">보고서</a>
+      <a href="#method">규칙</a>
+      <a href="https://github.com/changgi/databrief">소스</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero__grid">
+    <div>
+      <p class="eyebrow">From a table to a report</p>
+      <h1 id="hero-title">표 한 장,<br><em>보고서 한 장</em></h1>
+      <p class="lede">사업성과·운영 표를 붙여넣으면 빈 칸과 중복을 세고, 이상치를 표시하고, 집단별로 다시 더하고, 네 개의 회귀모형을 같은 조건에서 비교합니다. 결과는 숫자가 붙은 문장으로 나옵니다 — 표는 브라우저를 떠나지 않습니다.</p>
+      <div class="cta-row">
+        <button class="btn" id="load-sample" type="button">샘플 280행으로 시작</button>
+        <a class="btn ghost" href="#input">내 표 넣기</a>
+      </div>
+      <ul class="proof">
+        <li><b>4개</b><span>같은 분할로 비교하는 모형</span></li>
+        <li><b>0 전송</b><span>표가 서버로 가지 않음</span></li>
+        <li><b>seed 42</b><span>같은 결과를 다시 만들 수 있음</span></li>
+      </ul>
+    </div>
+
+    <aside class="specimen" aria-label="모형 비교 예시">
+      <div class="specimen__head">
+        <b>모형 비교</b>
+        <span>합성 예시 · KPI달성률</span>
+      </div>
+      <div class="specimen__body">
+        <div class="specimen__best">
+          <span class="chip chip--best">최적 Ridge</span>
+          <span class="specimen__r2">0.895</span>
+          <span class="specimen__unit">시험 R²</span>
+        </div>
+        <table class="mini">
+          <thead><tr><th>모형</th><th>R²</th><th>MAE</th></tr></thead>
+          <tbody>
+            <tr><td>Linear</td><td>0.894</td><td>5.62</td></tr>
+            <tr><td>Ridge</td><td><b>0.895</b></td><td><b>5.61</b></td></tr>
+            <tr><td>Tree</td><td>0.805</td><td>7.34</td></tr>
+            <tr><td>Forest</td><td>0.851</td><td>6.42</td></tr>
+          </tbody>
+        </table>
+        <p class="specimen__note">선형과 숲의 차이가 작습니다. 숫자만으로 설명되는 몫이 대부분이라는 뜻입니다.</p>
+      </div>
+      <div class="specimen__foot">
+        <span>학습 207 · 시험 69</span>
+        <span><b>4</b>개 모형</span>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section id="input" class="sec" aria-labelledby="input-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="sec__num">01 — 입력</p>
+      <h2 id="input-title">표를 그대로 붙여넣으세요</h2>
+      <p class="sec__lede">엑셀에서 복사한 표(탭), CSV, 세미콜론 구분 파일을 모두 읽습니다. 첫 줄이 머리글입니다. 머리글 이름과 열 순서는 바꾸지 마세요 — 결과 문장이 그 이름을 그대로 씁니다.</p>
+    </div>
+
+    <div class="panel">
+      <div class="toolbar">
+        <label class="file">
+          <input type="file" id="file-input" accept=".csv,.tsv,.txt,text/csv,text/plain">
+          <span>파일 선택</span>
+        </label>
+        <label class="field field--inline">
+          <span>구분자</span>
+          <select id="delimiter">
+            <option value="auto">자동</option>
+            <option value="tab">탭</option>
+            <option value="comma">쉼표</option>
+            <option value="semicolon">세미콜론</option>
+          </select>
+        </label>
+        <div class="toolbar__right">
+          <button class="btn small ghost" id="clear-btn" type="button">비우기</button>
+          <button class="btn small" id="analyze-btn" type="button">분석하기</button>
+        </div>
+      </div>
+      <label class="field">
+        <span class="visually-hidden">표 붙여넣기</span>
+        <textarea id="table-input" rows="9" spellcheck="false" placeholder="사업코드,부처명,사업유형,예산_억원,집행률_퍼센트,KPI달성률_퍼센트"></textarea>
+      </label>
+      <p class="hint" id="input-status">샘플이 자동으로 열립니다. 내 표를 넣으면 샘플을 덮어씁니다.</p>
+    </div>
+  </div>
+</section>
+
+<section id="profile" class="sec sec--alt" aria-labelledby="profile-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="sec__num">02 — 프로파일</p>
+      <h2 id="profile-title">무엇이 비어 있고, 무엇이 튀는가</h2>
+      <p class="sec__lede">행·열·빈 칸·같은 행을 먼저 세고, 숫자 열은 분포를, 범주 열은 상위 값을 보여 줍니다. 이상치는 지우지 않고 표시만 합니다 — 지우는 판단은 사람이 합니다.</p>
+    </div>
+
+    <div class="kpis">
+      <div class="kpi"><span>행</span><b id="kpi-rows">—</b></div>
+      <div class="kpi"><span>열</span><b id="kpi-cols">—</b></div>
+      <div class="kpi"><span>빈 칸</span><b id="kpi-missing">—</b></div>
+      <div class="kpi"><span>같은 행</span><b id="kpi-dup">—</b></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel__head">
+        <h3>열별 요약</h3>
+        <span class="panel__note" id="col-count">—</span>
+      </div>
+      <div class="table-scroll">
+        <table class="grid" id="col-table">
+          <thead>
+            <tr><th>열</th><th>형</th><th>빈 칸</th><th>고유값</th><th>요약</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel__head">
+        <h3>이상치</h3>
+        <div class="segmented" role="group" aria-label="이상치 기준">
+          <button type="button" class="seg" data-out="z" aria-pressed="true">|z|&gt;3</button>
+          <button type="button" class="seg" data-out="iqr" aria-pressed="false">IQR 1.5배</button>
+          <button type="button" class="seg" data-out="none" aria-pressed="false">표시 안 함</button>
+        </div>
+      </div>
+      <p class="panel__lede" id="out-summary">—</p>
+      <ul class="flag-list" id="out-list"></ul>
+      <label class="check">
+        <input type="checkbox" id="exclude-outliers" checked>
+        <span class="cbox" aria-hidden="true"></span>
+        <span>이상치 행을 모형 학습에서 제외 (원본 분석과 같음)</span>
+      </label>
+    </div>
+  </div>
+</section>
+
+<section id="group" class="sec" aria-labelledby="group-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="sec__num">03 — 집단</p>
+      <h2 id="group-title">어느 집단이 높은가</h2>
+      <p class="sec__lede">범주 하나를 고르면 숫자 한 열을 그 집단별로 다시 더합니다. 평균이 높은 순서로 세우고, 집단 크기와 표준편차를 함께 적습니다 — 작은 집단의 높은 평균은 대개 우연입니다.</p>
+    </div>
+
+    <div class="panel">
+      <div class="toolbar">
+        <label class="field field--inline"><span>범주</span><select id="group-col"></select></label>
+        <label class="field field--inline"><span>값</span><select id="value-col"></select></label>
+      </div>
+      <div class="bars" id="group-chart" role="img" aria-label="집단별 평균 막대그래프"></div>
+      <div class="table-scroll">
+        <table class="grid grid--tight" id="group-table">
+          <thead><tr><th>집단</th><th>건수</th><th>평균</th><th>표준편차</th><th>최소</th><th>최대</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="model" class="sec sec--alt" aria-labelledby="model-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="sec__num">04 — 모형</p>
+      <h2 id="model-title">네 모형, 같은 조건</h2>
+      <p class="sec__lede">맞힐 숫자 열 하나를 고르고, 설명에 쓸 열을 고릅니다. 학습·시험 분할과 seed를 고정해 두었으므로, 열을 바꾸지 않으면 같은 숫자가 나옵니다. R²는 시험셋에서 계산합니다.</p>
+    </div>
+
+    <div class="panel">
+      <div class="toolbar toolbar--wrap">
+        <label class="field field--inline"><span>맞힐 열</span><select id="target-col"></select></label>
+        <label class="field field--inline"><span>시험 비율</span><select id="test-size">
+          <option value="0.2">20%</option>
+          <option value="0.25" selected>25%</option>
+          <option value="0.3">30%</option>
+        </select></label>
+        <label class="field field--inline"><span>seed</span><input type="number" id="seed" value="42" min="0" max="999999" step="1"></label>
+        <div class="toolbar__right">
+          <button class="btn small" id="run-btn" type="button">모형 돌리기</button>
+        </div>
+      </div>
+
+      <fieldset class="features">
+        <legend>설명에 쓸 열</legend>
+        <div class="features__grid" id="feature-list"></div>
+        <p class="hint">파생 열(평가등급·라벨처럼 다른 열에서 계산된 값)은 기본으로 꺼 둡니다. 넣으면 R²가 실제보다 좋아 보입니다.</p>
+      </fieldset>
+
+      <div class="model-grid">
+        <div class="model-main">
+          <div class="panel__head">
+            <h3>시험셋 비교</h3>
+            <span class="panel__note" id="model-note">—</span>
+          </div>
+          <div class="table-scroll">
+            <table class="grid" id="model-table">
+              <thead><tr><th>모형</th><th>시험 R²</th><th>MAE</th><th>RMSE</th><th>학습 R²</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <div class="best" id="best-line">—</div>
+        </div>
+        <div class="model-side">
+          <h3>나무 깊이에 따른 R²</h3>
+          <div class="chart" id="depth-chart" role="img" aria-label="나무 깊이별 학습·시험 R² 곡선"></div>
+          <h3>중요도 — 시험셋에서 열을 섞었을 때</h3>
+          <ol class="imp" id="importance-list"></ol>
+          <p class="hint" id="imp-note"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="report" class="sec" aria-labelledby="report-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="sec__num">05 — 보고서</p>
+      <h2 id="report-title">근거가 붙은 문장</h2>
+      <p class="sec__lede">숫자를 문장으로 옮깁니다. 모든 문장에는 그 숫자가 나온 조건(행 수, 분할, seed)이 함께 적힙니다. 문장은 결론이 아니라 확인 목록입니다 — 인과는 이 도구가 말하지 않습니다.</p>
+    </div>
+
+    <div class="panel">
+      <ol class="report" id="report-body"></ol>
+      <div class="toolbar toolbar--wrap">
+        <button class="btn small ghost" id="copy-report" type="button">문장 복사</button>
+        <button class="btn small ghost" id="export-md" type="button">Markdown 저장</button>
+        <button class="btn small ghost" id="export-csv" type="button">열 요약 CSV</button>
+        <button class="btn small ghost" id="print-report" type="button">인쇄 · PDF</button>
+      </div>
+      <p class="hint" id="copy-status" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<section id="method" class="sec sec--alt" aria-labelledby="method-title">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="sec__num">06 — 규칙</p>
+      <h2 id="method-title">무엇을 계산하고, 무엇은 말하지 않는가</h2>
+    </div>
+
+    <div class="method">
+      <div class="mcard">
+        <span class="mnum">RULE 1</span>
+        <h3>이상치는 표시만</h3>
+        <p>|z|가 3을 넘거나 사분위 범위의 1.5배를 벗어난 값을 표시합니다. 지우는 것은 학습에서 제외 토글을 켰을 때뿐이고, 켜고 끈 결과를 모두 볼 수 있습니다.</p>
+      </div>
+      <div class="mcard">
+        <span class="mnum">RULE 2</span>
+        <h3>같은 분할, 같은 seed</h3>
+        <p>네 모형은 같은 학습·시험 분할에서 채점합니다. 선형·릿지는 표준화한 설계행렬을, 나무·숲은 원값을 씁니다. seed를 바꾸면 결과가 달라지는 폭까지 보여 줍니다.</p>
+      </div>
+      <div class="mcard">
+        <span class="mnum">RULE 3</span>
+        <h3>인과는 말하지 않음</h3>
+        <p>중요도는 「이 모형 안에서」의 뜻입니다. 상관과 R²는 원인을 가리키지 않습니다. 표본이 작으면 그 사실을 문장에 적고, 확정 대신 확인할 것을 남깁니다.</p>
+      </div>
+    </div>
+
+    <div class="note">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#123c3a" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+      <p>사업성과 표에는 부처·사업명 같은 공개 정보가 들어가지만, 내부 자료에는 사람 이름이 섞일 수 있습니다. 이 도구는 파일을 올리지 않고, 붙여넣은 글자를 네트워크로 보내지 않으며, 결과도 내보내기 전까지 이 탭에만 둡니다.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <strong>Databrief</strong>
+        <p>표의 빈 칸·중복·이상치·집단 차이·상관·모형 비교를 브라우저 안에서 계산하고, 근거 수치가 붙은 문장으로 돌려줍니다. 자동 문장은 결론을 대신하지 않습니다.</p>
+      </div>
+      <nav class="foot-links" aria-label="바닥글 링크">
+        <a href="https://github.com/changgi/databrief">GitHub 저장소</a>
+        <a href="https://github.com/changgi/databrief/blob/main/README.md">사용 안내</a>
+        <a href="https://github.com/changgi/databrief/blob/main/LICENSE">MIT 라이선스</a>
+        <a href="#method">계산 규칙</a>
+        <a href="https://changgi.archives.ai.kr/">만든 사람</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 송창기 · MIT License · 개인정보 처리 없음(no server)</span>
+      <span>버전 <code>v1.0.0</code> · 외부 CDN 0 · 정적 페이지</span>
+    </div>
+  </div>
+</footer>
+
+<noscript>
+  <p style="padding:16px;background:#f8e7dd;color:#6f2f10">이 도구는 브라우저에서 표를 계산합니다. JavaScript를 켜 주세요.</p>
+</noscript>
+
+<script src="https://changgi.archives.ai.kr/hub/hub-nav.js" data-group="g4" defer></script>
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,281 @@
+project_code,ministry,project_type,start_year,duration_years,budget_100m_krw,execution_pct,kpi_pct,satisfaction,jobs_created,beneficiaries,extended,grade,label
+HB-2026-101,"Ministry of Culture, Sports and Tourism",Culture & sports,2021,1,8.3,85.1,101.9,3.98,99,1466,new,S,on target
+HB-2026-102,"Ministry of Land, Infrastructure and Transport",Regional development,2022,2,11.1,93.5,116.3,4.33,42,1791,new,S,on target
+HB-2026-103,Ministry of Health and Welfare,Culture.sports,2021,3,3.4,88.1,106,3.74,92,3786,closed,S,on target
+HB-2026-104,Ministry of Environment,Environment,2024,1,72.3,87.2,112.6,4.48,69,3005,extended,S,on target
+HB-2026-105,"Ministry of Trade, Industry and Energy",Industry,2020,4,57.4,73.1,74.4,3.02,22,4248,new,B,below target
+HB-2026-106,"Ministry of Culture, Sports and Tourism",Culture & sports,2019,2,8.7,81.9,78.2,2.43,53,11063,extended,B,below target
+HB-2026-107,"Ministry of Land, Infrastructure and Transport",Regional development,2023,2,19,75.5,87.3,4.05,36,3191,closed,A,on target
+HB-2026-108,Ministry of Health and Welfare,Welfare,2022,2,42.4,99.8,113.6,,59,2252,new,S,on target
+HB-2026-109,Ministry of Environment,Environment,2022,5,8.9,78.5,91.2,4.21,81,9214,extended,A,on target
+HB-2026-110,"Ministry of Trade, Industry and Energy",Industry,2021,1,37.8,86.2,106.4,4.33,23,1208,new,S,on target
+HB-2026-111,"Ministry of Culture, Sports and Tourism",Culture & sports,2024,1,2.7,62.2,83,4.36,76,4889,extended,B,on target
+HB-2026-112,"Ministry of Land, Infrastructure and Transport",Regional development,2019,2,13,68.5,83.7,3.94,51,8248,new,B,on target
+HB-2026-113,Ministry of Health and Welfare,Welfare,2022,2,4210,96.6,132.7,4.22,49,382,extended,S,on target
+HB-2026-114,Ministry of Environment,Environment,2022,5,10.7,77.3,84.5,3.23,0,1403,extended,B,on target
+HB-2026-115,"Ministry of Trade, Industry and Energy",Industry,2023,5,27.8,85.1,84.3,2.77,0,533,new,B,on target
+HB-2026-116,"Ministry of Culture, Sports and Tourism",Culture & sports,2022,2,6.5,78.6,88.9,3.51,0,601,new,A,on target
+HB-2026-117,"Ministry of Land, Infrastructure and Transport",Regional development,2023,1,111.3,99.8,114.6,3.44,31,425,new,S,on target
+HB-2026-118,Ministry of Health and Welfare,Welfare,2019,4,26,83.9,84.9,3.26,44,838,new,B,on target
+HB-2026-119,Ministry of Environment,Environment,2023,2,10.2,77.7,90.2,4.01,52,1172,closed,A,on target
+HB-2026-120,"Ministry of Trade, Industry and Energy",Industry,2019,2,9,99.8,121.3,3.72,21,672,closed,S,on target
+HB-2026-121,"Ministry of Culture, Sports and Tourism",Culture & sports,2024,5,64.2,80.1,94.9,3.74,113,1612,closed,A,on target
+HB-2026-122,"Ministry of Land, Infrastructure and Transport",Regional development,2023,1,8.5,88.2,103.3,3.71,29,1288,closed,S,on target
+HB-2026-123,Ministry of Health and Welfare,Welfare,2022,3,37.3,84.3,104.5,4.08,28,3228,new,S,on target
+HB-2026-124,Ministry of Environment,Environment,2022,2,61.8,92,107.9,3.48,69,2004,new,S,on target
+HB-2026-125,"Ministry of Trade, Industry and Energy",Industry,2021,1,47.7,88.3,114.4,4.82,26,1673,new,S,on target
+HB-2026-126,"Ministry of Culture, Sports and Tourism",Culture & sports,2019,1,6.1,85.5,100.2,3.77,0,382,closed,S,on target
+HB-2026-127,"Ministry of Land, Infrastructure and Transport",Regional development,2023,2,28.3,85.3,98.1,3.81,13,2322,new,A,on target
+HB-2026-128,Ministry of Health and Welfare,Welfare,2020,3,3.2,66.2,76.6,3.65,50,437,extended,B,below target
+HB-2026-129,Ministry of Environment,Environment,2021,2,28,91,112.5,3.79,83,2801,extended,S,on target
+HB-2026-130,"Ministry of Trade, Industry and Energy",Industry,2019,4,3.8,81.9,96.9,3.98,0,5257,new,A,on target
+HB-2026-131,"Ministry of Culture, Sports and Tourism",Culture & sports,2020,3,21,99.8,127.5,4.13,27,2720,extended,S,on target
+HB-2026-132,"Ministry of Land, Infrastructure and Transport",Regional development,2019,2,8.1,68.7,95,4.67,75,7049,new,A,on target
+HB-2026-133,Ministry of Health and Welfare,Welfare,2022,5,51.3,98.4,118.1,3.41,51,1320,new,S,on target
+HB-2026-134,Ministry of Environment,Environment,2023,2,19.4,96.8,118.8,3.58,980,3628,extended,S,on target
+HB-2026-135,"Ministry of Trade, Industry and Energy",Industry,2024,1,32.1,99.8,117.3,3.48,49,2622,new,S,on target
+HB-2026-136,"Ministry of Culture, Sports and Tourism",Culture & sports,2022,2,6.6,81.9,93.5,3.52,39,395,closed,A,on target
+HB-2026-137,"Ministry of Land, Infrastructure and Transport",Regional development,2022,4,22.9,91.4,106.3,3.13,74,6305,new,S,on target
+HB-2026-138,Ministry of Health and Welfare,Welfare,2022,4,12.7,77.3,89.9,3.06,68,2504,extended,A,on target
+HB-2026-139,Ministry of Environment,Environment,2022,3,12.1,72.9,85.6,3.4,31,2026,extended,A,on target
+HB-2026-140,"Ministry of Trade, Industry and Energy",Industry,2019,4,22.8,94.7,117.7,4.49,7,1059,extended,S,on target
+HB-2026-141,"Ministry of Culture, Sports and Tourism",Culture & sports,2023,2,26.6,76.5,95.2,3.91,106,637,closed,A,on target
+HB-2026-142,"Ministry of Land, Infrastructure and Transport",Regional.dev,2023,1,15.4,85.5,103.1,4.27,62,1340,extended,S,on target
+HB-2026-143,Ministry of Health and Welfare,Welfare,2022,1,20.2,72.4,99.7,4.46,6,10978,closed,A,on target
+HB-2026-144,Ministry of Environment,Environment,2022,2,38.6,93.9,107.7,3.29,15,1118,new,S,on target
+HB-2026-145,"Ministry of Trade, Industry and Energy",Industry,2023,2,13.3,95.5,127.4,4.58,118,2016,closed,S,on target
+HB-2026-146,"Ministry of Culture, Sports and Tourism",Culture & sports,2023,5,43.6,75.9,99.6,4.53,40,3201,extended,A,on target
+HB-2026-147,"Ministry of Land, Infrastructure and Transport",Regional development,2021,5,5.1,90.3,114.2,4.19,53,4338,extended,S,on target
+HB-2026-148,Ministry of Health and Welfare,Welfare,2022,5,10.5,90.2,108.9,3.93,73,350,new,S,on target
+HB-2026-149,Ministry of Environment,Environment,2021,1,13.3,74.8,75.9,3.25,29,5327,new,B,below target
+HB-2026-150,"Ministry of Trade, Industry and Energy",Industry,2019,3,14.7,89.6,109.2,4.14,0,471,extended,S,on target
+HB-2026-151,"Ministry of Culture, Sports and Tourism",Culture & sports,2021,1,25,91.1,121.5,3.89,66,2834,new,S,on target
+HB-2026-152,"Ministry of Land, Infrastructure and Transport",Regional development,2019,4,4.4,82.7,101.5,4.83,27,3380,extended,S,on target
+HB-2026-153,Ministry of Health and Welfare,Welfare,2020,1,13.3,99.8,129.8,4.77,14,1393,new,S,on target
+HB-2026-154,Ministry of Environment,Environment,2022,1,30,84.3,87.4,3.17,55,2875,extended,A,on target
+HB-2026-155,"Ministry of Trade, Industry and Energy",Industry,2022,1,4,91.8,107.8,3.7,16,1736,new,S,on target
+HB-2026-156,"Ministry of Culture, Sports and Tourism",Culture & sports,2024,1,17.8,82.9,96.9,4.37,38,2571,new,A,on target
+HB-2026-157,"Ministry of Land, Infrastructure and Transport",Regional development,2019,2,31.1,88.9,96.8,3.79,64,1858,extended,A,on target
+HB-2026-158,Ministry of Health and Welfare,Welfare,2020,2,23.8,96.3,114.1,3.54,57,6148,new,S,on target
+HB-2026-159,Ministry of Environment,Environment,2021,4,44.3,93.4,123.8,4.48,58,5200000,new,S,on target
+HB-2026-160,"Ministry of Trade, Industry and Energy",Industry,2020,4,67.9,80.3,103.6,4.09,15,3440,new,S,on target
+HB-2026-161,"Ministry of Culture, Sports and Tourism",Culture & sports,2019,3,12.9,84.2,94.6,3.42,33,13872,new,A,on target
+HB-2026-162,"Ministry of Land, Infrastructure and Transport",Regional development,2022,3,65.6,84.5,102.5,4.69,86,3187,new,S,on target
+HB-2026-163,Ministry of Health and Welfare,Welfare,2024,1,28.5,91.9,115.3,4.39,44,1191,new,S,on target
+HB-2026-164,Ministry of Environment,Environment,2023,5,6.4,87.7,115,,18,1975,closed,S,on target
+HB-2026-165,"Ministry of Trade, Industry and Energy",Industry,2019,3,21,86.4,94.7,4.21,37,1888,closed,A,on target
+HB-2026-166,"Ministry of Culture, Sports and Tourism",Culture & sports,2021,3,34.5,88.6,83.9,3.15,33,518,extended,B,on target
+HB-2026-167,"Ministry of Land, Infrastructure and Transport",Regional development,2019,3,18.1,99.8,117,3.8,46,288,new,S,on target
+HB-2026-168,Ministry of Health and Welfare,Welfare,2019,5,8.9,84.9,96.4,3.72,87,976,extended,A,on target
+HB-2026-169,Ministry of Environment,Environment,2022,2,9.2,78.8,89.6,3.74,76,3499,closed,A,on target
+HB-2026-170,"Ministry of Trade, Industry and Energy",Industry,2020,4,16.4,86.4,96.2,3.28,29,5671,new,A,on target
+HB-2026-171,"Ministry of Culture, Sports and Tourism",Culture & sports,2020,1,14.9,85.4,99.7,4.11,16,798,new,A,on target
+HB-2026-172,"Ministry of Land, Infrastructure and Transport",Regional development,2021,1,35.8,68,88.5,3.83,61,26140,closed,A,on target
+HB-2026-173,Ministry of Health and Welfare,Welfare,2022,2,12.9,80.6,101.3,4.14,2,3026,closed,S,on target
+HB-2026-174,Ministry of Environment,Environment,2024,3,47.5,93.9,110.6,4.1,63,5576,closed,S,on target
+HB-2026-175,"Ministry of Trade, Industry and Energy",Industry,2022,4,17.9,94.3,130.5,4.73,91,20277,extended,S,on target
+HB-2026-176,"Ministry of Culture, Sports and Tourism",Culture & sports,2019,1,12.2,99.1,109,3.71,40,5184,extended,S,on target
+HB-2026-177,"Ministry of Land, Infrastructure and Transport",Regional development,2022,5,23.3,93.2,120.9,4.16,44,21280,new,S,on target
+HB-2026-178,Ministry of Health and Welfare,Welfare,2020,1,16.7,90.5,168,4.72,71,1780,closed,S,on target
+HB-2026-179,Ministry of Environment,Environment,2021,5,9.2,77.6,96.7,4.31,55,5705,new,A,on target
+HB-2026-180,"Ministry of Trade, Industry and Energy",Industry,2019,2,54.8,78.3,97.2,3.84,83,2653,extended,A,on target
+HB-2026-181,"Ministry of Culture, Sports and Tourism",Culture & sports,2021,4,22.9,80.8,99.8,3.91,56,3241,new,A,on target
+HB-2026-182,"Ministry of Land, Infrastructure and Transport",Regional development,2022,4,11.4,99.8,119,3.84,41,559,new,S,on target
+HB-2026-183,Ministry of Health and Welfare,Welfare,2022,5,29.5,74,79.4,3.24,0,793,extended,B,below target
+HB-2026-184,Ministry of Environment,Environment,2021,3,47.6,73.2,83.4,3.82,35,534,new,B,on target
+HB-2026-185,"Ministry of Trade, Industry and Energy",Industry,2024,2,28.3,78.9,90,3.58,49,982,new,A,on target
+HB-2026-186,"Ministry of Culture, Sports and Tourism",Culture & sports,2020,3,14.2,92.9,112.2,4.1,57,3273,extended,S,on target
+HB-2026-187,"Ministry of Land, Infrastructure and Transport",Regional development,2019,2,88.9,69.6,96.2,4.71,22,15309,extended,A,on target
+HB-2026-188,Ministry of Health and Welfare,Welfare,2022,1,9.4,91.5,96.6,2.59,49,1635,new,A,on target
+HB-2026-189,Ministry of Environment,Environment,2019,1,3.5,89.7,100.9,3.7,20,2440,extended,S,on target
+HB-2026-190,"Ministry of Trade, Industry and Energy",Industry,2024,4,269.2,86.6,117,4.96,39,845,extended,S,on target
+HB-2026-191,"Ministry of Culture, Sports and Tourism",Culture & sports,2020,3,33.9,93.2,130.1,4.82,73,1159,new,S,on target
+HB-2026-192,"Ministry of Land, Infrastructure and Transport",Regional development,2021,2,19,76.7,86,3.28,50,815,extended,A,on target
+HB-2026-193,Ministry of Health and Welfare,Welfare,2021,2,21.9,75.9,87.7,3.62,90,5072,new,A,on target
+HB-2026-194,Ministry of Environment,Environment,2020,5,13.4,81.3,80.5,2.25,22,2864,extended,B,on target
+HB-2026-195,"Ministry of Trade, Industry and Energy",Industry,2023,2,39.1,79.8,99.6,4.44,20,811,new,A,on target
+HB-2026-196,"Ministry of Culture, Sports and Tourism",Culture & sports,2022,2,11.2,99.8,128,3.92,,492,extended,S,on target
+HB-2026-197,"Ministry of Land, Infrastructure and Transport",Regional development,2023,2,14.4,81.7,99.3,4.37,54,8174,closed,A,on target
+HB-2026-198,Ministry of Health and Welfare,Welfare,2019,2,17.6,85,89,3.06,42,774,new,A,on target
+HB-2026-199,Ministry of Environment,Environment,2024,4,35,93,105.8,3.4,84,4578,new,S,on target
+HB-2026-200,"Ministry of Trade, Industry and Energy",Industry,2024,1,77.7,88.5,110.4,4.3,40,2046,new,S,on target
+HB-2026-201,"Ministry of Culture, Sports and Tourism",Culture & sports,2021,1,27.9,74.6,93.1,3.94,10,3211,extended,A,on target
+HB-2026-202,"Ministry of Land, Infrastructure and Transport",Regional development,2024,2,12.8,86.1,114.7,5,43,20449,new,S,on target
+HB-2026-203,Ministry of Health and Welfare,Welfare,2020,1,17.2,70,94.1,4.46,42,1339,new,A,on target
+HB-2026-204,Ministry of Environment,Environment,2024,3,51.3,78.9,101.9,4.14,0,623,extended,S,on target
+HB-2026-205,"Ministry of Trade, Industry and Energy",Industry,2023,2,30.9,85.5,98.6,4.06,39,3197,closed,A,on target
+HB-2026-206,"Ministry of Culture, Sports and Tourism",Culture & sports,2020,1,18.9,99.8,109.5,3.32,121,408,closed,S,on target
+HB-2026-207,"Ministry of Land, Infrastructure and Transport",Regional development,2020,5,45.6,84.4,102.4,4.17,32,1286,new,S,on target
+HB-2026-208,Ministry of Health and Welfare,Welfare,2019,3,48,85.9,93.2,3.68,0,2239,new,A,on target
+HB-2026-209,Ministry of Environment,Environment,2020,2,42.6,83.6,101.7,4.41,24,1657,extended,S,on target
+HB-2026-210,"Ministry of Trade, Industry and Energy",Industry,2022,1,53.6,73.1,89.8,3.71,48,1863,extended,A,on target
+HB-2026-211,"Ministry of Culture, Sports and Tourism",Culture & sports,2020,2,21.2,91.1,113.9,3.74,43,817,new,S,on target
+HB-2026-212,"Ministry of Land, Infrastructure and Transport",Regional development,2024,2,49.1,82.2,84.9,3.29,39,345,extended,B,on target
+HB-2026-213,Ministry of Health and Welfare,Welfare,2024,2,8.5,81.3,102.3,4.38,8,3954,new,S,on target
+HB-2026-214,Ministry of Environment,Environment,2023,1,37.9,86.6,107.1,4.73,45,2605,new,S,on target
+HB-2026-215,"Ministry of Trade, Industry and Energy",Industry,2020,4,7,93.8,102.4,2.39,83,354,new,S,on target
+HB-2026-216,"Ministry of Culture, Sports and Tourism",Culture & sports,2020,1,24.8,91.7,103.6,3.19,0,3873,closed,S,on target
+HB-2026-217,"Ministry of Land, Infrastructure and Transport",Regional development,2023,1,52.6,88.6,102.4,4.04,30,315,closed,S,on target
+HB-2026-218,Ministry of Health and Welfare,Welfare,2024,3,12.5,89.8,93,3.37,21,651,new,A,on target
+HB-2026-219,Ministry of Environment,Environment,2021,1,3.6,84.5,92.7,3.15,46,214,new,A,on target
+HB-2026-220,"Ministry of Trade, Industry and Energy",Industry,2020,2,14.5,94.9,113.2,3.38,89,1232,closed,S,on target
+HB-2026-221,"Ministry of Culture, Sports and Tourism",Culture & sports,2022,1,10.2,70.9,84.3,3.58,36,679,extended,B,on target
+HB-2026-222,"Ministry of Land, Infrastructure and Transport",Regional development,2019,1,89,94.3,126.9,4.84,42,2836,new,S,on target
+HB-2026-223,Ministry of Health and Welfare,Welfare,2019,1,12.5,90.2,114,4.56,5,334,extended,S,on target
+HB-2026-224,Ministry of Environment,Environment,2023,3,8.2,74.1,88.5,3.99,71,579,extended,A,on target
+HB-2026-225,"Ministry of Trade, Industry and Energy",Industry,2019,2,23.5,73.3,77.5,3.37,45,360,new,B,below target
+HB-2026-226,"Ministry of Culture, Sports and Tourism",Culture & sports,2023,1,12.8,83.2,94.1,3.79,35,1925,extended,A,on target
+HB-2026-227,"Ministry of Land, Infrastructure and Transport",Regional development,2019,3,8.2,73.7,73.2,2.97,42,38362,closed,B,below target
+HB-2026-228,Ministry of Health and Welfare,Welfare,2024,4,23.8,92.5,128.6,4.65,82,724,extended,S,on target
+HB-2026-229,Ministry of Environment,Environment,2021,5,24.6,83.2,88.8,2.51,20,11767,new,A,on target
+HB-2026-230,"Ministry of Trade, Industry and Energy",Industry,2023,1,12.1,73.9,89,3.52,34,606,new,A,on target
+HB-2026-231,"Ministry of Culture, Sports and Tourism",Culture & sports,2024,1,122.3,83.6,103.4,4.01,46,4365,closed,S,on target
+HB-2026-232,"Ministry of Land, Infrastructure and Transport",Regional development,2024,5,10.8,82.3,92.8,3.23,63,5731,new,A,on target
+HB-2026-233,Ministry of Health and Welfare,Welfare,2024,5,21.8,77.2,82.9,3.53,89,5977,new,B,on target
+HB-2026-234,Ministry of Environment,Environment,2021,1,9.6,99.8,117.7,3.28,5,788,new,S,on target
+HB-2026-235,"Ministry of Trade, Industry and Energy",Industry,2021,3,11.3,96.7,138.6,4.97,61,5547,closed,S,on target
+HB-2026-236,"Ministry of Culture, Sports and Tourism",Culture & sports,2023,1,19.7,87.8,101.7,3.87,52,2777,closed,S,on target
+HB-2026-237,"Ministry of Land, Infrastructure and Transport",Regional development,2020,4,10.5,94.7,124.2,4.79,74,358,closed,S,on target
+HB-2026-238,Ministry of Health and Welfare,Welfare,2019,4,28.2,93.1,125.7,4.45,32,164,new,S,on target
+HB-2026-239,Ministry of Environment,Environment,2022,5,19.4,86.2,100.1,3.51,64,7753,new,S,on target
+HB-2026-240,"Ministry of Trade, Industry and Energy",Industry,2022,3,25.8,84.5,94.9,3.54,61,23360,closed,A,on target
+HB-2026-241,"Ministry of Culture, Sports and Tourism",Culture & sports,2019,5,40.1,95.6,128.9,5,77,2683,closed,S,on target
+HB-2026-242,"Ministry of Land, Infrastructure and Transport",Regional development,2020,4,25.1,95.1,136,4.8,35,236,closed,S,on target
+HB-2026-243,Ministry of Health and Welfare,Welfare,2022,2,23.2,99.2,113.5,3.19,119,3617,extended,S,on target
+HB-2026-244,Ministry of Environment,Environment,2023,4,29.5,58,76,4.54,100,1851,extended,B,below target
+HB-2026-245,"Ministry of Trade, Industry and Energy",Industry,2020,2,35.3,86.6,109.2,4.31,65,4544,extended,S,on target
+HB-2026-246,"Ministry of Culture, Sports and Tourism",Culture & sports,2024,1,6.5,79.4,93.7,3.65,76,1525,closed,A,on target
+HB-2026-247,"Ministry of Land, Infrastructure and Transport",Regional development,2024,1,21.2,99.8,115.8,3.77,58,9021,extended,S,on target
+HB-2026-248,Ministry of Health and Welfare,Welfare,2024,2,14.2,82.7,99,3.95,43,7611,new,A,on target
+HB-2026-249,Ministry of Environment,Environment,2023,5,13.6,87.3,101.6,4.21,0,3751,new,S,on target
+HB-2026-250,"Ministry of Trade, Industry and Energy",Industry,2021,3,9.1,84.3,92.4,3.19,24,1071,extended,A,on target
+HB-2026-251,"Ministry of Culture, Sports and Tourism",Culture & sports,2022,1,14.2,89.2,104.7,3.58,67,422,new,S,on target
+HB-2026-252,"Ministry of Land, Infrastructure and Transport",Regional development,2020,2,57.7,99.8,127,4.08,51,2526,new,S,on target
+HB-2026-253,Ministry of Health and Welfare,Welfare,2023,2,21.3,81.9,92.4,3.92,39,550,closed,A,on target
+HB-2026-254,Ministry of Environment,Environment,2022,4,13.1,78.7,87.8,3.81,72,428,extended,A,on target
+HB-2026-255,"Ministry of Trade, Industry and Energy",Industry,2021,5,8.5,99.8,118.6,3.58,79,1145,new,S,on target
+HB-2026-256,"Ministry of Culture, Sports and Tourism",Culture & sports,2024,1,10.1,71.8,89.8,4.57,31,2748,extended,A,on target
+HB-2026-257,"Ministry of Land, Infrastructure and Transport",Regional development,2023,1,32.4,97.1,129.1,4.11,115,1197,closed,S,on target
+HB-2026-258,Ministry of Health and Welfare,Welfare,2023,4,34,65.7,90.8,4.64,52,928,closed,A,on target
+HB-2026-259,Ministry of Environment,Environment,2022,1,109.3,94.2,122.8,4.08,72,7943,new,S,on target
+HB-2026-260,"Ministry of Trade, Industry and Energy",Industry,2020,3,33.7,81.4,89.2,3.56,107,2993,new,A,on target
+HB-2026-261,"Ministry of Culture, Sports and Tourism",Culture & sports,2021,1,4.6,84.4,106.3,4.31,0,5715,closed,S,on target
+HB-2026-262,"Ministry of Land, Infrastructure and Transport",Regional development,2021,3,16.1,69.8,98.5,4.97,0,699,new,A,on target
+HB-2026-263,Ministry of Health and Welfare,Welfare,2023,1,15.1,73.8,99.1,4.18,11,2652,new,A,on target
+HB-2026-264,Ministry of Environment,Environment,2020,5,22.5,99.2,109.9,3.18,7,552,closed,S,on target
+HB-2026-265,"Ministry of Trade, Industry and Energy",Industry,2019,5,10.7,93.7,119.5,4.53,43,1223,extended,S,on target
+HB-2026-266,"Ministry of Culture, Sports and Tourism",Culture & sports,2022,4,17.8,71.5,76,3.29,10,2829,new,B,below target
+HB-2026-267,"Ministry of Land, Infrastructure and Transport",Regional development,2022,2,92.2,86.3,107.2,4.2,3,3232,new,S,on target
+HB-2026-268,Ministry of Health and Welfare,Welfare,2024,1,25.7,88.3,107.5,4.24,43,345,closed,S,on target
+HB-2026-269,Ministry of Environment,Environment,2022,3,6.6,80,104.2,4.71,68,704,extended,S,on target
+HB-2026-270,"Ministry of Trade, Industry and Energy",Industry,2023,1,50.1,66.4,82.2,3.65,83,302,new,B,on target
+HB-2026-271,"Ministry of Culture, Sports and Tourism",Culture & sports,2019,5,14.1,99.8,99.4,2.43,5,1940,new,A,on target
+HB-2026-272,"Ministry of Land, Infrastructure and Transport",Regional development,2020,1,34.3,84.5,115.4,4.84,19,6757,closed,S,on target
+HB-2026-273,Ministry of Health and Welfare,Welfare,2022,1,2.1,95.2,125.2,4.48,0,7314,new,S,on target
+HB-2026-274,Ministry of Environment,Environment,2022,4,42.3,85.6,96.1,4.28,34,2231,closed,A,on target
+HB-2026-275,"Ministry of Trade, Industry and Energy",Industry,2023,2,27.7,76.2,85.9,4.45,88,1710,closed,A,on target
+HB-2026-276,"Ministry of Culture, Sports and Tourism",Culture & sports,2021,5,5.6,86.9,108.6,4.85,37,339,new,S,on target
+HB-2026-277,"Ministry of Land, Infrastructure and Transport",Regional development,2023,1,18.5,84.5,100.8,4.6,65,3754,new,S,on target
+HB-2026-278,Ministry of Health and Welfare,Welfare,2022,1,71.2,95.5,130.6,4.62,72,526,closed,S,on target
+HB-2026-279,Ministry of Environment,Environment,2024,5,33.5,84.7,100.6,3.82,28,2266,extended,S,on target
+HB-2026-280,"Ministry of Trade, Industry and Energy",Industry,2023,4,5.9,99.8,128.9,4.5,20,9378,extended,S,on target
+HB-2026-281,"Ministry of Culture, Sports and Tourism",Culture & sports,2022,1,14.4,99.8,130.1,4.7,0,13383,extended,S,on target
+HB-2026-282,"Ministry of Land, Infrastructure and Transport",Regional development,2019,5,21.9,86.9,98.4,3.99,19,782,extended,A,on target
+HB-2026-283,Ministry of Health and Welfare,Welfare,2020,1,7.7,76.4,105.8,5,0,4218,closed,S,on target
+HB-2026-284,Ministry of Environment,Environment,2024,5,4.7,68.8,73.4,3.03,39,783,new,B,below target
+HB-2026-285,"Ministry of Trade, Industry and Energy",Industry,2021,2,30.6,70.5,89.1,3.63,32,5919,new,A,on target
+HB-2026-286,"Ministry of Culture, Sports and Tourism",Culture & sports,2023,3,65.2,81.4,96.2,3.89,73,2194,new,A,on target
+HB-2026-287,"Ministry of Land, Infrastructure and Transport",Regional development,2021,1,44.2,80.2,102.4,4.26,34,415,new,S,on target
+HB-2026-288,Ministry of Health and Welfare,Welfare,2019,5,19.7,89.8,102.4,3.78,51,17726,new,S,on target
+HB-2026-289,Ministry of Environment,Environment,2019,4,13.1,99.8,125.3,4.04,36,5744,new,S,on target
+HB-2026-290,"Ministry of Trade, Industry and Energy",Industry,2021,1,17.7,81.9,94.2,4.19,58,9445,new,A,on target
+HB-2026-291,"Ministry of Culture, Sports and Tourism",Culture & sports,2023,3,49.8,93.4,111.9,3.66,54,19198,new,S,on target
+HB-2026-292,"Ministry of Land, Infrastructure and Transport",Regional development,2022,2,13.9,70.2,78,3.52,97,4059,closed,B,below target
+HB-2026-293,Ministry of Health and Welfare,Welfare,2023,1,5.3,83.1,110.7,4.43,44,943,closed,S,on target
+HB-2026-294,Ministry of Environment,Environment,2023,2,12.1,67,74.6,2.99,32,301,closed,B,below target
+HB-2026-295,"Ministry of Trade, Industry and Energy",Industry,2022,2,13.9,86.5,102.1,3.92,22,1848,closed,S,on target
+HB-2026-296,"Ministry of Culture, Sports and Tourism",Culture & sports,2023,4,42.4,81.7,101.6,4.31,60,1115,closed,S,on target
+HB-2026-297,"Ministry of Land, Infrastructure and Transport",Regional development,2022,5,10.8,86.9,110.1,5,22,1694,extended,S,on target
+HB-2026-298,Ministry of Health and Welfare,Welfare,2022,5,12.8,68.9,85.8,4.51,61,300,new,A,on target
+HB-2026-299,Ministry of Environment,Environment,2023,1,29,97.3,111.3,3.36,22,970,new,S,on target
+HB-2026-300,"Ministry of Trade, Industry and Energy",Industry,2023,1,12,68,80.7,3.97,28,1290,closed,B,on target
+HB-2026-301,"Ministry of Culture, Sports and Tourism",Culture & sports,2021,1,7.9,93.6,123.9,4.25,5,393,new,S,on target
+HB-2026-302,"Ministry of Land, Infrastructure and Transport",Regional development,2021,1,51.3,90.5,119.1,5,23,47296,extended,S,on target
+HB-2026-303,Ministry of Health and Welfare,Welfare,2021,2,23.6,80.1,89.4,3.85,14,510,closed,A,on target
+HB-2026-304,Ministry of Environment,Environment,2024,1,95,89.9,101.2,3.76,81,6347,closed,S,on target
+HB-2026-305,"Ministry of Trade, Industry and Energy",Industry,2021,2,18.1,84.4,104,4.52,23,3953,extended,S,on target
+HB-2026-306,"Ministry of Culture, Sports and Tourism",Culture & sports,2024,2,17.7,82.2,102.2,4.48,37,1620,extended,S,on target
+HB-2026-307,"Ministry of Land, Infrastructure and Transport",Regional development,2023,2,37.4,74,86,3.84,64,3844,new,A,on target
+HB-2026-308,Ministry of Health and Welfare,Welfare,2023,3,38.4,84.7,107,4.03,19,11926,extended,S,on target
+HB-2026-309,Ministry of Environment,Environment,2024,2,6.1,98.7,111.4,3.43,78,792,new,S,on target
+HB-2026-310,"Ministry of Trade, Industry and Energy",Industry,2022,1,103.4,86.7,95.9,3.14,59,580,new,A,on target
+HB-2026-311,"Ministry of Culture, Sports and Tourism",Culture & sports,2024,4,5.7,71.5,82.1,3.81,77,4302,closed,B,on target
+HB-2026-312,"Ministry of Land, Infrastructure and Transport",Regional development,2022,5,18.1,74.5,88,3.65,39,4626,extended,A,on target
+HB-2026-313,Ministry of Health and Welfare,Welfare,2021,1,17,99.8,107.4,3.14,20,1517,new,S,on target
+HB-2026-314,Ministry of Environment,Environment,2019,5,66.2,87.8,107.5,3.62,0,609,extended,S,on target
+HB-2026-315,"Ministry of Trade, Industry and Energy",Industry,2021,2,23.4,90.2,100.1,2.81,46,599,new,S,on target
+HB-2026-316,"Ministry of Culture, Sports and Tourism",Culture & sports,2021,5,24.9,90.7,115.3,3.7,82,1141,closed,S,on target
+HB-2026-317,"Ministry of Land, Infrastructure and Transport",Regional development,2023,4,79.1,81.9,101.1,3.85,45,1901,new,S,on target
+HB-2026-318,Ministry of Health and Welfare,Welfare,2022,3,59.5,86.6,106.9,4.26,38,5171,closed,S,on target
+HB-2026-319,Ministry of Environment,Environment,2020,4,20.7,86.9,94.9,3.6,80,2899,extended,A,on target
+HB-2026-320,"Ministry of Trade, Industry and Energy",Industry,2023,5,22.4,94.4,112,4.11,15,229,new,S,on target
+HB-2026-321,"Ministry of Culture, Sports and Tourism",Culture & sports,2022,3,13.7,96.7,125.4,3.92,66,986,extended,S,on target
+HB-2026-322,"Ministry of Land, Infrastructure and Transport",Regional development,2019,4,63,79.1,93.4,3.76,5,5647,extended,A,on target
+HB-2026-323,Ministry of Health and Welfare,Welfare,2022,4,32.4,77.3,104.8,4.7,25,4479,new,S,on target
+HB-2026-324,Ministry of Environment,Environment,2024,3,14.5,87,91.4,3.35,43,1318,closed,A,on target
+HB-2026-325,"Ministry of Trade, Industry and Energy",Industry,2024,3,12.6,92.3,119.5,4.13,61,2629,extended,S,on target
+HB-2026-326,"Ministry of Culture, Sports and Tourism",Culture & sports,2022,3,54.6,87.2,97.6,3.8,53,3916,extended,A,on target
+HB-2026-327,"Ministry of Land, Infrastructure and Transport",Regional development,2023,2,14.2,90.1,104.5,3.01,47,998,extended,S,on target
+HB-2026-328,Ministry of Health and Welfare,Welfare,2023,1,8.4,90.7,115.9,4.03,91,8385,closed,S,on target
+HB-2026-329,Ministry of Environment,Environment,2020,3,24.2,81.2,99.2,4.31,62,2132,new,A,on target
+HB-2026-330,"Ministry of Trade, Industry and Energy",Industry,2020,2,22.2,89.3,103.2,3.88,28,898,extended,S,on target
+HB-2026-331,"Ministry of Culture, Sports and Tourism",Culture & sports,2022,3,10.5,74.4,89.8,3.86,128,663,closed,A,on target
+HB-2026-332,"Ministry of Land, Infrastructure and Transport",Regional development,2024,2,7.8,98.3,122.4,4.32,35,1868,new,S,on target
+HB-2026-333,Ministry of Health and Welfare,Welfare,2024,3,84.4,99.3,118,3.45,71,7071,new,S,on target
+HB-2026-334,Ministry of Environment,Environment,2019,4,48.7,83.2,98,4.06,84,250,closed,A,on target
+HB-2026-335,"Ministry of Trade, Industry and Energy",Industry,2020,2,26.2,91.6,110.7,3.09,54,2220,new,S,on target
+HB-2026-336,"Ministry of Culture, Sports and Tourism",Culture & sports,2021,3,23.1,66.3,94.7,4.91,42,14058,new,A,on target
+HB-2026-337,"Ministry of Land, Infrastructure and Transport",Regional development,2024,1,13.1,79,86.8,3.32,81,726,extended,A,on target
+HB-2026-338,Ministry of Health and Welfare,Welfare,2023,4,159.3,90.8,104,3.31,70,1318,extended,S,on target
+HB-2026-339,Ministry of Environment,Environment,2022,3,105.2,93.3,109.2,3.25,41,10949,extended,S,on target
+HB-2026-340,"Ministry of Trade, Industry and Energy",Industry,2021,4,19.2,80.9,87.9,3.93,46,2030,extended,A,on target
+HB-2026-341,"Ministry of Culture, Sports and Tourism",Culture & sports,2023,5,14.7,86.6,98.1,3.51,90,747,extended,A,on target
+HB-2026-342,"Ministry of Land, Infrastructure and Transport",Regional development,2024,5,9.1,75,82.1,3.79,52,3759,new,B,on target
+HB-2026-343,Ministry of Health and Welfare,Welfare,2023,1,44.8,91.9,103.6,3,55,3445,closed,S,on target
+HB-2026-344,Ministry of Environment,Environment,2022,2,6.7,87.3,100.5,3.92,36,264,closed,S,on target
+HB-2026-345,"Ministry of Trade, Industry and Energy",Industry,2023,2,13.3,99.8,125.1,4,36,4056,new,S,on target
+HB-2026-346,"Ministry of Culture, Sports and Tourism",Culture & sports,2019,1,14.5,82.4,103.5,3.73,0,2569,closed,S,on target
+HB-2026-347,"Ministry of Land, Infrastructure and Transport",Regional development,2021,5,96.3,61.6,77.2,3.59,53,1989,new,B,below target
+HB-2026-348,Ministry of Health and Welfare,Welfare,2019,3,42.9,99.8,118.3,3.75,12,393,closed,S,on target
+HB-2026-349,Ministry of Environment,Environment,2023,5,16.6,66.5,72.3,3.13,24,2646,closed,B,below target
+HB-2026-350,"Ministry of Trade, Industry and Energy",Industry,2022,2,31.7,72.6,84.8,3.4,14,1914,new,B,on target
+HB-2026-351,"Ministry of Culture, Sports and Tourism",Culture & sports,2022,2,4.8,76,74.3,3.08,30,1157,new,B,below target
+HB-2026-352,"Ministry of Land, Infrastructure and Transport",Regional development,2020,1,56.9,95.3,108.7,3.24,43,7990,new,S,on target
+HB-2026-353,Ministry of Health and Welfare,Welfare,2020,2,12.4,92.1,120.3,4.23,72,144,new,S,on target
+HB-2026-354,Ministry of Environment,Environment,2020,1,33.1,82.2,87.8,3.45,102,8297,extended,A,on target
+HB-2026-355,"Ministry of Trade, Industry and Energy",Industry,2019,3,37.4,97,122.2,4.1,49,1877,closed,S,on target
+HB-2026-356,"Ministry of Culture, Sports and Tourism",Culture & sports,2021,3,10,77.5,85.3,3.15,63,8403,closed,A,on target
+HB-2026-357,"Ministry of Land, Infrastructure and Transport",Regional development,2023,2,75.8,71.3,92.3,3.96,104,2120,extended,A,on target
+HB-2026-358,Ministry of Health and Welfare,Welfare,2022,4,21.5,90.7,123,4.6,66,2092,extended,S,on target
+HB-2026-359,Ministry of Environment,Environment,2022,3,18.4,90.9,116.8,3.94,78,3946,new,S,on target
+HB-2026-360,"Ministry of Trade, Industry and Energy",Industry,2021,2,12.4,84.6,91,3.2,23,2242,new,A,on target
+HB-2026-361,"Ministry of Culture, Sports and Tourism",Culture & sports,2020,4,17,95.7,112.5,3.5,60,255,new,S,on target
+HB-2026-362,"Ministry of Land, Infrastructure and Transport",Regional development,2021,3,23,95.4,117.1,4.25,0,6661,new,S,on target
+HB-2026-363,Ministry of Health and Welfare,Welfare,2020,3,58.6,82.3,102.1,4.15,76,2744,new,S,on target
+HB-2026-364,Ministry of Environment,Environment,2024,2,31.8,66,78.4,4.05,85,26985,new,B,below target
+HB-2026-365,"Ministry of Trade, Industry and Energy",Industry,2020,1,40.7,84.7,106.6,4.88,16,200,closed,S,on target
+HB-2026-366,"Ministry of Culture, Sports and Tourism",Culture & sports,2023,4,67.2,76,110.2,5,24,4423,extended,S,on target
+HB-2026-367,"Ministry of Land, Infrastructure and Transport",Regional development,2021,2,30.1,85.2,96.8,3.49,45,2590,closed,A,on target
+HB-2026-368,Ministry of Health and Welfare,Welfare,2024,5,31.9,87.5,108.3,4.41,45,1939,new,S,on target
+HB-2026-369,Ministry of Environment,Environment,2019,5,8.2,78.1,87.3,3.81,16,16833,closed,A,on target
+HB-2026-370,"Ministry of Trade, Industry and Energy",Industry,2021,3,30.8,95.1,107.5,2.88,30,1128,new,S,on target
+HB-2026-371,"Ministry of Culture, Sports and Tourism",Culture & sports,2021,2,22.5,73.6,91.9,3.87,46,5823,new,A,on target
+HB-2026-372,"Ministry of Land, Infrastructure and Transport",Regional development,2019,1,84.6,88,123.5,5,75,703,new,S,on target
+HB-2026-373,Ministry of Health and Welfare,Welfare,2021,5,7,88.1,88.9,3.2,83,6889,new,A,on target
+HB-2026-374,Ministry of Environment,Environment,2021,1,11.7,90.8,118.7,4.38,0,779,new,S,on target
+HB-2026-375,"Ministry of Trade, Industry and Energy",Industry,2021,1,10.8,97.6,125.7,5,54,7516,new,S,on target
+HB-2026-376,"Ministry of Culture, Sports and Tourism",Culture & sports,2019,1,23.2,81.5,92.8,4.28,21,2489,extended,A,on target
+HB-2026-377,"Ministry of Land, Infrastructure and Transport",Regional development,2024,2,10,99,127,5,82,4837,new,S,on target
+HB-2026-378,Ministry of Health and Welfare,Welfare,2024,1,21.1,89.6,105.2,4.13,82,2099,new,S,on target
+HB-2026-106,"Ministry of Culture, Sports and Tourism",Culture & sports,2019,2,8.7,81.9,78.2,2.43,53,11063,extended,B,below target
+HB-2026-189,Ministry of Environment,Environment,2019,1,3.5,89.7,100.9,3.7,20,2440,extended,S,on target

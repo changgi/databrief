@@ -1,0 +1,77 @@
+{
+ "url": "http://127.0.0.1:8163/index.html",
+ "base": "http://127.0.0.1:8163/index.html",
+ "checks": {
+  "en_switch": {
+   "ok": true,
+   "detail": "ko_ratio=0.0 lang=en data-lang=en source=url",
+   "skip": false
+  },
+  "engine_v21": {
+   "ok": true,
+   "detail": "v2.1",
+   "skip": false
+  },
+  "ko_return": {
+   "ok": true,
+   "detail": "ko_ratio=0.891 lang=ko",
+   "skip": false
+  },
+  "toggle": {
+   "ok": true,
+   "detail": "placed=header links=[{'label': 'KO', 'href': '/index.html?lang=ko', 'w': 44, 'h': 44, 'current': True, 'set': 'ko'}, {'label': 'EN', 'href': '/index.html?lang=en', 'w': 44, 'h': 44, 'current': False, 'set': 'en'}] small=0 current=['KO']",
+   "skip": false
+  },
+  "overflow_390": {
+   "ok": true,
+   "detail": "0px",
+   "skip": false
+  },
+  "toggle_390": {
+   "ok": true,
+   "detail": "placed=float x=12 y=782 links=[{'label': 'EN', 'href': '/index.html?lang=en', 'w': 44, 'h': 44, 'current': False, 'set': 'en'}]",
+   "skip": false
+  },
+  "persist": {
+   "ok": true,
+   "detail": "clicked=True storage=en next_lang=en source=stored",
+   "skip": false
+  },
+  "auto_seoul_ko": {
+   "ok": true,
+   "detail": "tz=Asia/Seoul locale=ko-KR want=ko got=ko source=auto",
+   "skip": false
+  },
+  "auto_newyork_en": {
+   "ok": true,
+   "detail": "tz=America/New_York locale=en-US want=en got=en source=auto",
+   "skip": false
+  },
+  "auto_newyork_ko": {
+   "ok": true,
+   "detail": "tz=America/New_York locale=ko-KR want=ko got=ko source=auto",
+   "skip": false
+  },
+  "auto_seoul_en": {
+   "ok": true,
+   "detail": "tz=Asia/Seoul locale=en-US want=ko got=ko source=auto",
+   "skip": false
+  },
+  "attrs": {
+   "ok": true,
+   "detail": "0건 ",
+   "skip": false
+  },
+  "console": {
+   "ok": true,
+   "detail": "0건 ",
+   "skip": false
+  }
+ },
+ "notes": [],
+ "engine": "v2.1",
+ "korean_ratio": {
+  "en": 0.0,
+  "ko": 0.891
+ }
+}

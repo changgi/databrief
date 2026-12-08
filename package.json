@@ -1,0 +1,17 @@
+{
+  "name": "databrief",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "표 한 장에서 분석 보고서까지 — 프로파일·이상치·집단 통계·상관·4개 회귀모형 비교",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run --pool=forks",
+    "test:watch": "vitest",
+    "e2e": "python3 scripts/e2e_check.py",
+    "check": "python3 harness/check.py"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.9"
+  }
+}

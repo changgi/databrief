@@ -1,0 +1,789 @@
+{
+  "meta": {
+    "generated_at": "2026-12-09 00:26:21 KST",
+    "version": "1.1.0",
+    "browser": "159.0.8154.6",
+    "python": "3.12.16",
+    "platform": "Linux-6.12.118-guest-1.2-x86_64-with-glibc2.41",
+    "viewports": {
+      "desktop": [
+        1920,
+        1080
+      ],
+      "mobile": [
+        390,
+        844
+      ]
+    },
+    "json_path": "reports/d17/20261209-002615-audit.json",
+    "md_path": "reports/d17/20261209-002615-audit.md",
+    "reference": "references/design-17-sites.md"
+  },
+  "sites": [
+    {
+      "url": "http://127.0.0.1:8161/index.html",
+      "label": "databrief-local",
+      "desktop": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080,
+          "kind": "desktop"
+        },
+        "url": "http://127.0.0.1:8161/index.html",
+        "label": "databrief-local",
+        "status": 200,
+        "navError": null,
+        "metrics": {
+          "doc": {
+            "title": "Databrief — 표 한 장에서 분석 보고서까지",
+            "lang": "ko",
+            "url": "http://127.0.0.1:8161/index.html",
+            "readyState": "complete",
+            "bodyHeight": 6548,
+            "pageHeight": 6548
+          },
+          "overflow": {
+            "px": 0,
+            "viewportW": 1920,
+            "scrollW": 1920,
+            "offenders": []
+          },
+          "type": {
+            "bodySize": 15.5,
+            "bodySamples": 30,
+            "rootSize": 16,
+            "h1Size": 54,
+            "ratio": 3.48,
+            "h1Count": 1,
+            "h2Count": 6,
+            "h3Count": 8,
+            "h2Size": 33,
+            "h3Size": 16.5,
+            "h1Text": "표 한 장,보고서 한 장",
+            "h1Texts": [
+              "표 한 장,보고서 한 장"
+            ],
+            "h2Text": "표를 그대로 붙여넣으세요",
+            "h3Text": "열별 요약",
+            "fontFamilies": [
+              "system-ui",
+              "Noto Sans KR",
+              "JetBrains Mono",
+              "Noto Serif KR",
+              "ui-sans-serif",
+              "Arial"
+            ],
+            "fontFamilyCount": 6
+          },
+          "footer": {
+            "found": true,
+            "height": 278,
+            "links": 5,
+            "hasCopyright": true,
+            "hasSource": true,
+            "text": "Databrief 표의 빈 칸·중복·이상치·집단 차이·상관·모형 비교를 브라우저 안에서 계산하고, 근거 수치가 붙은 문장으로 돌려줍니다. 자동 문장은 결론을 대신하지 않습니다. GitHub 저장소 사용 안내 MIT 라이선스 계산 규칙 만든 사람 © 2026 송창기 · MIT License · 개인정보 처리 없음(no server) 버전 v1.0.0 · 외부 CDN 0 · 정적 페이지",
+            "tag": "footer"
+          },
+          "motion": {
+            "scanned": 747,
+            "transitioned": 23,
+            "animatedEls": 0,
+            "infiniteAnimations": 0,
+            "layoutTransitionCount": 0,
+            "longTransitionCount": 0,
+            "layoutTransitions": [],
+            "longTransitions": [],
+            "runningAnimations": 0,
+            "totalAnimations": 0
+          },
+          "touch": {
+            "total": 48,
+            "compliant": 32,
+            "hardCount": 13,
+            "softCount": 3,
+            "hard": [
+              {
+                "path": "input#exclude-outliers",
+                "w": 20,
+                "h": 20,
+                "label": "on"
+              },
+              {
+                "path": "div#feature-list > label > input",
+                "w": 19,
+                "h": 19,
+                "label": "부처명"
+              },
+              {
+                "path": "div#feature-list > label > input",
+                "w": 19,
+                "h": 19,
+                "label": "사업유형"
+              },
+              {
+                "path": "div#feature-list > label > input",
+                "w": 19,
+                "h": 19,
+                "label": "착수연도"
+              },
+              {
+                "path": "div#feature-list > label > input",
+                "w": 19,
+                "h": 19,
+                "label": "사업기간_년"
+              },
+              {
+                "path": "div#feature-list > label > input",
+                "w": 19,
+                "h": 19,
+                "label": "예산_억원"
+              },
+              {
+                "path": "div#feature-list > label > input",
+                "w": 19,
+                "h": 19,
+                "label": "집행률_퍼센트"
+              },
+              {
+                "path": "div#feature-list > label > input",
+                "w": 19,
+                "h": 19,
+                "label": "만족도_점"
+              }
+            ],
+            "soft": [
+              {
+                "path": "div.panel__head > div.segmented > button.seg",
+                "w": 52,
+                "h": 38,
+                "label": "|z|>3"
+              },
+              {
+                "path": "div.panel__head > div.segmented > button.seg",
+                "w": 80,
+                "h": 38,
+                "label": "IQR 1.5배"
+              },
+              {
+                "path": "div.panel__head > div.segmented > button.seg",
+                "w": 76,
+                "h": 38,
+                "label": "표시 안 함"
+              }
+            ]
+          },
+          "contrast": {
+            "checked": 275,
+            "pass": 272,
+            "fail": 3,
+            "unknown": 0,
+            "worst": [
+              {
+                "path": "div.wrap > div.sec__head > p.sec__num",
+                "text": "01 — 입력",
+                "color": "rgb(162, 78, 38)",
+                "bg": "rgb(225,227,222)",
+                "ratio": 4.43,
+                "need": 4.5,
+                "size": 12,
+                "weight": 700
+              },
+              {
+                "path": "div.wrap > div.sec__head > p.sec__num",
+                "text": "03 — 집단",
+                "color": "rgb(162, 78, 38)",
+                "bg": "rgb(225,227,222)",
+                "ratio": 4.43,
+                "need": 4.5,
+                "size": 12,
+                "weight": 700
+              },
+              {
+                "path": "div.wrap > div.sec__head > p.sec__num",
+                "text": "05 — 보고서",
+                "color": "rgb(162, 78, 38)",
+                "bg": "rgb(225,227,222)",
+                "ratio": 4.43,
+                "need": 4.5,
+                "size": 12,
+                "weight": 700
+              }
+            ]
+          },
+          "hero": {
+            "h1InViewport": true,
+            "ctaInViewport": 2,
+            "ctaTexts": [
+              "표 넣기로 바로 가기",
+              "샘플 280행으로 시작"
+            ],
+            "linksInViewport": 15
+          },
+          "depth": {
+            "bodyBgImage": true,
+            "layeredSections": 3,
+            "shadowCards": 1,
+            "gradientCount": 4,
+            "paperSignal": false
+          },
+          "icons": {
+            "svgCount": 2,
+            "strokeWidths": [
+              "1.8"
+            ]
+          },
+          "metaSeo": {
+            "icons": [
+              {
+                "rel": "icon",
+                "href": "assets/favicon.svg",
+                "type": "image/svg+xml",
+                "sizes": ""
+              },
+              {
+                "rel": "icon",
+                "href": "assets/favicon-32.png",
+                "type": "image/png",
+                "sizes": "32x32"
+              },
+              {
+                "rel": "apple-touch-icon",
+                "href": "assets/apple-touch-icon.png",
+                "type": "",
+                "sizes": ""
+              }
+            ],
+            "iconDoublePrefix": 0,
+            "iconDataEmpty": 0,
+            "ogImage": "https://changgi.github.io/databrief/og.png",
+            "ogUrl": "https://changgi.github.io/databrief/",
+            "ogImageWidth": "1200",
+            "ogImageHeight": "630",
+            "ogTitle": "표 한 장이 보고서 한 장이 되려면",
+            "twitterCard": "summary_large_image",
+            "twitterImage": "https://changgi.github.io/databrief/og.png",
+            "canonical": "https://changgi.github.io/databrief/",
+            "canonicalCount": 1,
+            "themeColor": "#f5f3ee"
+          },
+          "clipGuard": {
+            "html": "clip",
+            "body": "clip"
+          },
+          "tokens": {
+            "cssCustomProperties": 22
+          },
+          "sections": {
+            "sectionCount": 7,
+            "navCount": 2
+          }
+        },
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "warnings": [],
+        "css": {
+          "reducedMotionQuery": true,
+          "hasWillChange": false,
+          "blockedSheets": 0,
+          "bytes": 26910,
+          "keyframes": 0,
+          "customProperties": 33
+        },
+        "motionProbe": {
+          "normal": {
+            "animated": 0,
+            "transitions": 23,
+            "running": 0
+          },
+          "reduce": {
+            "animated": 0,
+            "transitions": 0,
+            "running": 0
+          }
+        },
+        "overflowTrace": {
+          "max": 0,
+          "at": 0,
+          "final": 0,
+          "samples": 75
+        },
+        "faviconIco": null,
+        "hydration": {
+          "mismatch": false,
+          "samples": []
+        },
+        "screenshot": "reports/d17/shots/127.0.0.1-8161-index.html-1920x1080.png",
+        "durationMs": 2845
+      },
+      "mobile": {
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "kind": "mobile"
+        },
+        "url": "http://127.0.0.1:8161/index.html",
+        "label": "databrief-local",
+        "status": 200,
+        "navError": null,
+        "metrics": {
+          "doc": {
+            "title": "Databrief — 표 한 장에서 분석 보고서까지",
+            "lang": "ko",
+            "url": "http://127.0.0.1:8161/index.html",
+            "readyState": "complete",
+            "bodyHeight": 9783,
+            "pageHeight": 9783
+          },
+          "overflow": {
+            "px": 0,
+            "viewportW": 390,
+            "scrollW": 390,
+            "offenders": []
+          },
+          "type": {
+            "bodySize": 15.5,
+            "bodySamples": 30,
+            "rootSize": 16,
+            "h1Size": 34,
+            "ratio": 2.19,
+            "h1Count": 1,
+            "h2Count": 6,
+            "h3Count": 8,
+            "h2Size": 25,
+            "h3Size": 16.5,
+            "h1Text": "표 한 장,보고서 한 장",
+            "h1Texts": [
+              "표 한 장,보고서 한 장"
+            ],
+            "h2Text": "표를 그대로 붙여넣으세요",
+            "h3Text": "열별 요약",
+            "fontFamilies": [
+              "system-ui",
+              "Noto Sans KR",
+              "JetBrains Mono",
+              "Noto Serif KR",
+              "ui-sans-serif",
+              "Arial"
+            ],
+            "fontFamilyCount": 6
+          },
+          "footer": {
+            "found": true,
+            "height": 542,
+            "links": 5,
+            "hasCopyright": true,
+            "hasSource": true,
+            "text": "Databrief 표의 빈 칸·중복·이상치·집단 차이·상관·모형 비교를 브라우저 안에서 계산하고, 근거 수치가 붙은 문장으로 돌려줍니다. 자동 문장은 결론을 대신하지 않습니다. GitHub 저장소 사용 안내 MIT 라이선스 계산 규칙 만든 사람 © 2026 송창기 · MIT License · 개인정보 처리 없음(no server) 버전 v1.0.0 · 외부 CDN 0 · 정적 페이지",
+            "tag": "footer"
+          },
+          "motion": {
+            "scanned": 747,
+            "transitioned": 23,
+            "animatedEls": 0,
+            "infiniteAnimations": 0,
+            "layoutTransitionCount": 0,
+            "longTransitionCount": 0,
+            "layoutTransitions": [],
+            "longTransitions": [],
+            "runningAnimations": 0,
+            "totalAnimations": 0
+          },
+          "touch": {
+            "total": 47,
+            "compliant": 31,
+            "hardCount": 13,
+            "softCount": 3,
+            "hard": [
+              {
+                "path": "input#exclude-outliers",
+                "w": 19,
+                "h": 20,
+                "label": "on"
+              },
+              {
+                "path": "div#feature-list > label > input",
+                "w": 19,
+                "h": 19,
+                "label": "부처명"
+              },
+              {
+                "path": "div#feature-list > label > input",
+                "w": 19,
+                "h": 19,
+                "label": "사업유형"
+              },
+              {
+                "path": "div#feature-list > label > input",
+                "w": 19,
+                "h": 19,
+                "label": "착수연도"
+              },
+              {
+                "path": "div#feature-list > label > input",
+                "w": 19,
+                "h": 19,
+                "label": "사업기간_년"
+              },
+              {
+                "path": "div#feature-list > label > input",
+                "w": 19,
+                "h": 19,
+                "label": "예산_억원"
+              },
+              {
+                "path": "div#feature-list > label > input",
+                "w": 19,
+                "h": 19,
+                "label": "집행률_퍼센트"
+              },
+              {
+                "path": "div#feature-list > label > input",
+                "w": 19,
+                "h": 19,
+                "label": "만족도_점"
+              }
+            ],
+            "soft": [
+              {
+                "path": "div.panel__head > div.segmented > button.seg",
+                "w": 52,
+                "h": 38,
+                "label": "|z|>3"
+              },
+              {
+                "path": "div.panel__head > div.segmented > button.seg",
+                "w": 80,
+                "h": 38,
+                "label": "IQR 1.5배"
+              },
+              {
+                "path": "div.panel__head > div.segmented > button.seg",
+                "w": 76,
+                "h": 38,
+                "label": "표시 안 함"
+              }
+            ]
+          },
+          "contrast": {
+            "checked": 273,
+            "pass": 270,
+            "fail": 3,
+            "unknown": 0,
+            "worst": [
+              {
+                "path": "div.wrap > div.sec__head > p.sec__num",
+                "text": "01 — 입력",
+                "color": "rgb(162, 78, 38)",
+                "bg": "rgb(225,227,222)",
+                "ratio": 4.43,
+                "need": 4.5,
+                "size": 12,
+                "weight": 700
+              },
+              {
+                "path": "div.wrap > div.sec__head > p.sec__num",
+                "text": "03 — 집단",
+                "color": "rgb(162, 78, 38)",
+                "bg": "rgb(225,227,222)",
+                "ratio": 4.43,
+                "need": 4.5,
+                "size": 12,
+                "weight": 700
+              },
+              {
+                "path": "div.wrap > div.sec__head > p.sec__num",
+                "text": "05 — 보고서",
+                "color": "rgb(162, 78, 38)",
+                "bg": "rgb(225,227,222)",
+                "ratio": 4.43,
+                "need": 4.5,
+                "size": 12,
+                "weight": 700
+              }
+            ]
+          },
+          "hero": {
+            "h1InViewport": true,
+            "ctaInViewport": 2,
+            "ctaTexts": [
+              "표 넣기로 바로 가기",
+              "샘플 280행으로 시작"
+            ],
+            "linksInViewport": 12
+          },
+          "depth": {
+            "bodyBgImage": true,
+            "layeredSections": 3,
+            "shadowCards": 2,
+            "gradientCount": 4,
+            "paperSignal": false
+          },
+          "icons": {
+            "svgCount": 2,
+            "strokeWidths": [
+              "1.8"
+            ]
+          },
+          "metaSeo": {
+            "icons": [
+              {
+                "rel": "icon",
+                "href": "assets/favicon.svg",
+                "type": "image/svg+xml",
+                "sizes": ""
+              },
+              {
+                "rel": "icon",
+                "href": "assets/favicon-32.png",
+                "type": "image/png",
+                "sizes": "32x32"
+              },
+              {
+                "rel": "apple-touch-icon",
+                "href": "assets/apple-touch-icon.png",
+                "type": "",
+                "sizes": ""
+              }
+            ],
+            "iconDoublePrefix": 0,
+            "iconDataEmpty": 0,
+            "ogImage": "https://changgi.github.io/databrief/og.png",
+            "ogUrl": "https://changgi.github.io/databrief/",
+            "ogImageWidth": "1200",
+            "ogImageHeight": "630",
+            "ogTitle": "표 한 장이 보고서 한 장이 되려면",
+            "twitterCard": "summary_large_image",
+            "twitterImage": "https://changgi.github.io/databrief/og.png",
+            "canonical": "https://changgi.github.io/databrief/",
+            "canonicalCount": 1,
+            "themeColor": "#f5f3ee"
+          },
+          "clipGuard": {
+            "html": "clip",
+            "body": "clip"
+          },
+          "tokens": {
+            "cssCustomProperties": 22
+          },
+          "sections": {
+            "sectionCount": 7,
+            "navCount": 2
+          }
+        },
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "warnings": [],
+        "css": {
+          "reducedMotionQuery": true,
+          "hasWillChange": false,
+          "blockedSheets": 0,
+          "bytes": 26910,
+          "keyframes": 0,
+          "customProperties": 33
+        },
+        "motionProbe": {
+          "normal": {
+            "animated": 0,
+            "transitions": 23,
+            "running": 0
+          },
+          "reduce": {
+            "animated": 0,
+            "transitions": 0,
+            "running": 0
+          }
+        },
+        "overflowTrace": {
+          "max": 0,
+          "at": 0,
+          "final": 0,
+          "samples": 84
+        },
+        "faviconIco": null,
+        "hydration": {
+          "mismatch": false,
+          "samples": []
+        },
+        "screenshot": "reports/d17/shots/127.0.0.1-8161-index.html-390x844.png",
+        "durationMs": 2250
+      },
+      "scored": {
+        "criteria": [
+          {
+            "key": "overflow",
+            "name": "① 가로 넘침 0",
+            "ref": "Mobbin / BeUI",
+            "max": 20,
+            "score": 20,
+            "status": "pass",
+            "summary": "넘침 0px (390) · 넘침 0px (1920)",
+            "evidence": [
+              "1920px — 스크롤 폭 1920px / 뷰포트 1920px · 넘침 0px",
+              "390px — 스크롤 폭 390px / 뷰포트 390px · 넘침 0px"
+            ]
+          },
+          {
+            "key": "errors",
+            "name": "② 콘솔·페이지 오류 0",
+            "ref": "안정성",
+            "max": 15,
+            "score": 15.0,
+            "status": "pass",
+            "summary": "오류 0건 (1920 0 · 390 0)",
+            "evidence": [
+              "콘솔 오류 0 · 페이지 예외 0"
+            ]
+          },
+          {
+            "key": "type",
+            "name": "③ 타이포 위계",
+            "ref": "Font in Logo / Recent Design",
+            "max": 15,
+            "score": 15.0,
+            "status": "pass",
+            "summary": "H1/본문 3.48:1 · H1 1개",
+            "evidence": [
+              "본문 15.5px · H1 54px → 비율 **3.48:1** (기준 1.6:1)",
+              "H1 1개 · H2 6개 · H3 8개",
+              "크기: H1 54.0px / H2 33.0px / H3 16.5px",
+              "H1 문구: “표 한 장,보고서 한 장”",
+              "폰트 계열 6종 사용: system-ui, Noto Sans KR, JetBrains Mono, Noto Serif KR, ui-sans-serif"
+            ]
+          },
+          {
+            "key": "footer",
+            "name": "④ 푸터 구조",
+            "ref": "Footer Design",
+            "max": 15,
+            "score": 15.0,
+            "status": "pass",
+            "summary": "푸터 있음 · 링크 5개",
+            "evidence": [
+              "푸터 발견 (`footer`, 높이 278px)",
+              "링크 5개 · 저작권 표기 있음 · 출처/버전/약관 있음",
+              "문구: “Databrief 표의 빈 칸·중복·이상치·집단 차이·상관·모형 비교를 브라우저 안에서 계산하고, 근거 수치가 붙은 문장으로 돌려줍니다. 자동 문장은 결론을 대신하지 않습니다. GitHub 저장소 사용 안내 MIT 라이선스 계산 규칙 만든 사람 © 2026 송창기 · MIT Licens”"
+            ]
+          },
+          {
+            "key": "motion",
+            "name": "⑤ 60fps·reduced-motion",
+            "ref": "60FPS / Motion in Design",
+            "max": 15,
+            "score": 15.0,
+            "status": "pass",
+            "summary": "reduced-motion 대응 · 레이아웃 트랜지션 0개",
+            "evidence": [
+              "`prefers-reduced-motion` CSS 있음 · 기능 반응 확인 (애니메이션 23개 → 0개)",
+              "레이아웃 속성 트랜지션 0개 (width·height·top·left 등 → GPU 비친화)",
+              "0.3초 초과 트랜지션 0개 · 정의된 @keyframes 0개"
+            ]
+          },
+          {
+            "key": "touch",
+            "name": "⑥ 터치 타겟",
+            "ref": "BeUI / Mobbin",
+            "max": 10,
+            "score": 4.1,
+            "status": "warn",
+            "summary": "44px 충족률 66.0% (47개)",
+            "evidence": [
+              "390px 상호작용 요소 47개 중 44px 미만 16개 (작은 타겟 13개 · 24~43px 3개) → 충족률 66.0%",
+              "작음 `input#exclude-outliers` 19×20px “on”",
+              "작음 `div#feature-list > label > input` 19×19px “부처명”",
+              "작음 `div#feature-list > label > input` 19×19px “사업유형”",
+              "작음 `div#feature-list > label > input` 19×19px “착수연도”",
+              "약간 작음 `div.panel__head > div.segmented > button.seg` 52×38px “|z|>3”",
+              "약간 작음 `div.panel__head > div.segmented > button.seg` 80×38px “IQR 1.5배”",
+              "약간 작음 `div.panel__head > div.segmented > button.seg` 76×38px “표시 안 함”"
+            ]
+          },
+          {
+            "key": "contrast",
+            "name": "⑦ 명도 대비",
+            "ref": "WCAG AA",
+            "max": 10,
+            "score": 10.0,
+            "status": "pass",
+            "summary": "통과율 98.9% (272/275)",
+            "evidence": [
+              "검사 275개 · 통과 272개 (98.9%) · 미달 3개 · 판정불가(배경 이미지) 0개",
+              "4.43:1 (기준 4.5:1) `rgb(162, 78, 38)` on `rgb(225,227,222)` — “01 — 입력”",
+              "4.43:1 (기준 4.5:1) `rgb(162, 78, 38)` on `rgb(225,227,222)` — “03 — 집단”",
+              "4.43:1 (기준 4.5:1) `rgb(162, 78, 38)` on `rgb(225,227,222)` — “05 — 보고서”"
+            ]
+          }
+        ],
+        "total": 94.1,
+        "grade": "A",
+        "measured": true,
+        "max": 100,
+        "summary": {
+          "title": "Databrief — 표 한 장에서 분석 보고서까지",
+          "status": 200,
+          "desktop": {
+            "overflowPx": 0,
+            "errors": 0,
+            "h1": "표 한 장,보고서 한 장",
+            "bodyHeight": 6548,
+            "durationMs": 2845
+          },
+          "mobile": {
+            "overflowPx": 0,
+            "errors": 0,
+            "touchTotal": 47,
+            "durationMs": 2250
+          }
+        }
+      },
+      "gate": {
+        "checks": [
+          {
+            "key": "favicon",
+            "status": "pass",
+            "evidence": [
+              "icon `icon` href `assets/favicon.svg`",
+              "icon `icon` href `assets/favicon-32.png`",
+              "icon `apple-touch-icon` href `assets/apple-touch-icon.png`"
+            ]
+          },
+          {
+            "key": "share_card",
+            "status": "pass",
+            "evidence": [
+              "og:image `https://changgi.github.io/databrief/og.png` · og:image:width×height 1200×630",
+              "og:url `https://changgi.github.io/databrief/` · canonical `https://changgi.github.io/databrief/` · twitter:card `summary_large_image`"
+            ]
+          },
+          {
+            "key": "hydration",
+            "status": "pass",
+            "evidence": [
+              "콘솔 오류 0 · 페이지 예외 0 · 하이드레이션 신호 없음"
+            ]
+          },
+          {
+            "key": "mobile_width",
+            "status": "pass",
+            "evidence": [
+              "로딩 중 최대 넘침 0px (t=0ms, 샘플 84) · settle 후 0px",
+              "`overflow-x` html=clip · body=clip"
+            ]
+          }
+        ],
+        "failed": 0,
+        "warned": 0,
+        "passed": 4,
+        "ok": true
+      },
+      "actions": [
+        {
+          "priority": "P2",
+          "title": "모바일 터치 타겟 44×44px",
+          "detail": "44px 미만 16개. 버튼·아이콘 링크에 `min-height:44px; min-width:44px; display:inline-flex; align-items:center`, 칩 사이 간격 `gap:8px` 이상."
+        }
+      ]
+    }
+  ]
+}
